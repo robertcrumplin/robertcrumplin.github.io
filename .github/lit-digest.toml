@@ -1,0 +1,250 @@
+# Settings for the eighteenth-century environmental literature digest
+# (the hidden page robertcrumplin.com/ecolit-7huueqp0sf/).
+#
+# HOW IT WORKS
+# Once a day the digest asks Crossref, the registry of journal DOIs, for new articles in the journals
+# below, plus anything new by the scholars under [people]. It scores each article against the
+# keywords and lists the ones that pass. Every run re-scores the whole of the last year, so a change
+# here applies to the whole page, not only to articles that arrive later. Saving this file on GitHub
+# re-runs the digest straight away; the page updates a minute or two later.
+#
+# KEYWORDS
+# - "phrase" = weight. Weight 3 is a strong sign, 1 a weak one.
+# - Capitals and accents don't matter.
+# - A * at the end matches any ending: "ecolog*" matches ecology, ecological, ecologies.
+# - Without a *, a keyword matches whole words only: "pope" matches Pope, not "popery".
+# - Each keyword counts once per article, and double if it is in the title.
+# - Abstracts are searched when the publisher provides one; many humanities journals don't,
+#   so titles matter most.
+#
+# Lines starting with # are comments and are ignored.
+
+
+[settings]
+environment_needed = 3     # an article must score at least this against [environment] ...
+period_needed = 3          # ... and/or this against [period], depending on the journal (see below)
+skip_book_reviews = true   # leave out book reviews
+keep_days = 365            # how far back the page goes
+period_years = [1660, 1830]   # a year in this range in the title or abstract counts towards [period] ...
+period_year_weight = 3        # ... with this weight
+
+
+# ---------------------------------------------------------------------------------------------------
+# JOURNALS: "Journal name" = "ISSN". Give both the print and the online ISSN where there are two,
+# separated by a comma: Crossref often files new articles under only one of them.
+# The section a journal is in decides what its articles must match.
+
+[period_journals]
+# Eighteenth-century and Romantic-period journals: articles only need to match [environment].
+"Eighteenth-Century Studies" = "0013-2586, 1086-315X"
+"Eighteenth-Century Life" = "0098-2601, 1086-3192"
+"Eighteenth-Century Fiction" = "0840-6286, 1911-0243"
+"The Eighteenth Century: Theory and Interpretation" = "1935-0201"
+"Journal for Eighteenth-Century Studies" = "1754-0194, 1754-0208"
+"Studies in Eighteenth-Century Culture" = "1938-6133"
+"ABO: Interactive Journal for Women in the Arts, 1640–1830" = "2157-7129"
+"Eighteenth-Century Ireland" = "0790-7915"
+"Lumen" = "1209-3696, 1927-8284"
+"Studies in Romanticism" = "0039-3762, 2330-118X"
+"European Romantic Review" = "1050-9585, 1740-4657"
+"Romanticism" = "1354-991X, 1750-0192"
+"The Wordsworth Circle" = "0043-8006"
+
+[environment_journals]
+# Environmental humanities and natural history journals: articles only need to match [period].
+"ISLE: Interdisciplinary Studies in Literature and Environment" = "1076-0962, 1759-1090"
+"Green Letters: Studies in Ecocriticism" = "1468-8417, 2168-1414"
+"Ecozon@" = "2171-9594"
+"Environmental Humanities" = "2201-1919"
+"Environment and History" = "0967-3407, 1752-7023"
+"Archives of Natural History" = "0260-9541, 1755-6260"
+
+[general_journals]
+# Literary journals covering all periods: articles must match both [environment] and [period].
+"ELH" = "0013-8304, 1080-6547"
+"SEL: Studies in English Literature 1500–1900" = "1522-9270"
+"The Review of English Studies" = "0034-6551, 1471-6968"
+"Modern Philology" = "0026-8232, 1545-6951"
+"Studies in Philology" = "1543-0383"
+"PMLA" = "0030-8129, 1938-1530"
+"The Modern Language Review" = "0026-7937, 2222-4319"
+"Notes and Queries" = "0029-3970, 1471-6941"
+"Essays in Criticism" = "0014-0856, 1471-6852"
+"Women's Writing" = "0969-9082, 1747-5848"
+"Huntington Library Quarterly" = "0018-7895, 1544-399X"
+"Configurations" = "1080-6520"
+# Not available through Crossref, so left out: Philological Quarterly; Resilience (nothing new since mid 2025).
+
+
+# ---------------------------------------------------------------------------------------------------
+# KEYWORDS
+
+[environment]
+# Ecocriticism and the environmental humanities
+"ecocritic*" = 4
+"ecolog*" = 3
+"ecopoetic*" = 4
+"environment*" = 3
+"environmental humanities" = 4
+"anthropocene" = 4
+"nonhuman" = 3
+"non-human" = 3
+"more-than-human" = 3
+"multispecies" = 3
+"posthuman*" = 2
+# Nature, landscape and place
+"nature" = 1               # weak on its own: "the nature of ..." is common
+"natural world" = 3
+"landscape*" = 2
+"wilderness" = 3
+"sublime" = 1
+"picturesque" = 2
+"prospect poem*" = 3
+"countryside" = 2
+"rural" = 1
+"enclosure*" = 3
+"common land" = 3
+"commons" = 1              # weak on its own: "House of Commons"
+"forest*" = 2
+"wood*" = 1
+"tree*" = 2
+"river*" = 1
+"sea" = 1
+"ocean*" = 2
+"island*" = 1
+"mountain*" = 2
+"garden*" = 2
+"park*" = 1
+# Weather, climate, earth
+"weather*" = 3
+"climat*" = 3
+"storm*" = 2
+"flood*" = 2
+"drought*" = 3
+"frost*" = 2
+"season*" = 1
+"meteorolog*" = 3
+"earthquake*" = 3
+"geolog*" = 3
+"volcan*" = 3
+# Animals and plants
+"animal*" = 3
+"creature*" = 2
+"bird*" = 2
+"insect*" = 2
+"bee*" = 2
+"livestock" = 3
+"sheep" = 2
+"horse*" = 1
+"species" = 2
+"extinction" = 3
+"plant*" = 2
+"botan*" = 3
+"flower*" = 2
+"herbal*" = 2
+"vegetable*" = 2
+# Natural history, science and land use
+"natural history" = 4
+"naturalist*" = 4
+"natural philosoph*" = 2
+"linnae*" = 3
+"husbandry" = 3
+"agricultur*" = 3
+"georgic*" = 4
+"pastoral" = 3
+"improvement" = 2
+"waste*" = 2
+"pollut*" = 3
+"smoke" = 2
+"coal" = 2
+"mining" = 2
+"resource*" = 1
+"plantation*" = 2
+"sugar" = 1
+"tobacco" = 1
+
+
+[period]
+# The long eighteenth century
+"eighteenth-century" = 4
+"eighteenth century" = 4
+"18th-century" = 4
+"18th century" = 4
+"long eighteenth century" = 4
+"enlightenment" = 3
+"augustan" = 3
+"georgian" = 2
+"restoration" = 2
+"romantic*" = 2
+"sensibility" = 2
+"neoclassical" = 2
+"scriblerian*" = 4
+# Writers (add or remove freely)
+"james thomson" = 4
+"thomson" = 2
+"the seasons" = 3
+"alexander pope" = 4
+"pope's" = 3
+"windsor-forest" = 4
+"william cowper" = 4
+"cowper" = 3
+"the task" = 2
+"gilbert white" = 4
+"selborne" = 4
+"daniel defoe" = 4
+"defoe" = 3
+"robinson crusoe" = 4
+"jonathan swift" = 4
+"gulliver*" = 3
+"samuel johnson" = 4
+"oliver goldsmith" = 4
+"deserted village" = 4
+"george crabbe" = 4
+"crabbe" = 3
+"thomas gray" = 3
+"christopher smart" = 4
+"jubilate agno" = 4
+"john dyer" = 4
+"the fleece" = 3
+"john philips" = 3
+"anne finch" = 4
+"mary leapor" = 4
+"ann yearsley" = 4
+"stephen duck" = 4
+"charlotte smith" = 4
+"anna seward" = 4
+"anna laetitia barbauld" = 4
+"barbauld" = 3
+"erasmus darwin" = 4
+"the botanic garden" = 4
+"robert burns" = 3
+"william wordsworth" = 3
+"wordsworth" = 2
+"john clare" = 3
+"samuel taylor coleridge" = 3
+"mary wollstonecraft" = 3
+"rousseau" = 2
+"buffon" = 3
+"linnaeus" = 3
+"joseph banks" = 4
+"captain cook" = 3
+"james cook" = 3
+"cook's voyages" = 4
+"thomas pennant" = 4
+"william gilpin" = 4
+"capability brown" = 4
+"jane austen" = 2
+"frances burney" = 3
+"samuel richardson" = 3
+"henry fielding" = 3
+"laurence sterne" = 3
+"aphra behn" = 3
+"john gay" = 3
+
+
+[people]
+# Scholars to follow: any new article by them is always listed, at the top, in any journal
+# (not only the ones above). Write names as they appear on articles, e.g. "Jane Smith".
+# A very common name may also bring in namesakes from other fields; if that happens, remove it.
+names = [
+]

@@ -291,8 +291,12 @@ def main():
     store['items'] = {k: v for k, v in store['items'].items() if v['created'] >= cutoff}
 
     # score everything kept, with the current settings
-    picked = []
-    for it in store['items'].values():
+    picked, titles = [], set()
+    for it in sorted(store['items'].values(), key=lambda x: x['created'], reverse=True):
+        same = (plain(it['title']), plain(it['journal']))     # one article registered under two DOIs
+        if same in titles:
+            continue
+        titles.add(same)
         if NOT_AN_ARTICLE.search(it['title'].strip()) or (s.get('skip_book_reviews', True) and REVIEW.search(it['title'].strip())):
             continue
         es, etags = score(it['title'], it['abstract'], env_kw)

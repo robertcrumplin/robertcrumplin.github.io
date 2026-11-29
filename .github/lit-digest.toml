@@ -21,8 +21,8 @@
 
 
 [settings]
-environment_needed = 3     # an article must score at least this against [environment] ...
-period_needed = 3          # ... and/or this against [period], depending on the journal (see below)
+environment_needed = 4     # an article must score at least this against [environment] ...
+period_needed = 4          # ... and/or this against [period], depending on the journal (see below)
 skip_book_reviews = true   # leave out book reviews
 keep_days = 365            # how far back the page goes
 period_years = [1660, 1830]   # a year in this range in the title or abstract counts towards [period] ...
@@ -102,7 +102,9 @@ period_year_weight = 3        # ... with this weight
 "prospect poem*" = 3
 "countryside" = 2
 "rural" = 1
-"enclosure*" = 3
+"enclosure*" = 4
+"poach*" = 3
+"game laws" = 3
 "common land" = 3
 "commons" = 1              # weak on its own: "House of Commons"
 "forest*" = 2
@@ -132,7 +134,10 @@ period_year_weight = 3        # ... with this weight
 "creature*" = 2
 "bird*" = 2
 "insect*" = 2
-"bee*" = 2
+"bee" = 2
+"bees" = 2
+"beekeep*" = 3
+"hive*" = 2
 "livestock" = 3
 "sheep" = 2
 "horse*" = 1

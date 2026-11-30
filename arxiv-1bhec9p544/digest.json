@@ -1,6 +1,194 @@
 {
  "days": [
   {
+   "date": "2026-11-30",
+   "total": 257,
+   "papers": [
+    {
+     "id": "2611.36915",
+     "kind": "cross",
+     "title": "Genus-one Landau-Ginzburg-Saito theory for descendant Gromov-Witten theory on the projective line",
+     "authors": "Vyacheslav Lysov",
+     "categories": [
+      "math-ph",
+      "hep-th",
+      "math.MP"
+     ],
+     "score": 14,
+     "tags": [
+      "gromov-witten",
+      "landau-ginzburg",
+      "genus-one"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We define the genus-one correlation functions for the descendants in the Landau-Ginzburg-Saito theory. We show that the correlation functions obey puncture, divisor, dilaton, and genus-one topological recursion relations. We define a mirror map for the genus-one observables."
+    },
+    {
+     "id": "2611.37147",
+     "kind": "new",
+     "title": "Correspondence between Gravitational Virtual Structure Constants and Gravitational Gromov-Witten Invariants of Projective Calabi-Yau Hypersurfaces",
+     "authors": "Masao Jinzenji",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 13,
+     "tags": [
+      "gromov-witten",
+      "givental",
+      "calabi-yau"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "In this paper, we clarify the relation between the generalized hypergeometric functions used in the mirror computation of a Calabi-Yau hypersurface in $CP^{k-1}$ and gravitational Gromov-Witten invariants of a certain type. As a result, we give a proof of Givental's version of the mirror theorem for the Calabi-Yau hypersurface from the point of view of virtual structure constants."
+    },
+    {
+     "id": "2611.36544",
+     "kind": "new",
+     "title": "Monodromy of divisors in moduli spaces of curves in positive characteristic",
+     "authors": "Ma Luo, Tatsunari Watanabe",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 10,
+     "tags": [
+      "moduli spaces of curves",
+      "moduli space",
+      "toric"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Let $D$ be an irreducible divisor in the moduli stack of smooth curves of genus at least three over an algebraically closed field of characteristic $p>0$. We prove that, after pullback to any smooth integral variety dominating $D$, the geometric monodromy of the universal curve on first $\\ell$-adic cohomology is Zariski dense in the symplectic group for every prime $\\ell\\ne p$."
+    },
+    {
+     "id": "2611.37066",
+     "kind": "new",
+     "title": "On the symplectic deformation invariance of Kodaira dimension for threefolds",
+     "authors": "Jingcao Wu",
+     "categories": [
+      "math.AG",
+      "math.SG"
+     ],
+     "score": 6,
+     "tags": [
+      "gromov-witten",
+      "blow-ups"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We study the symplectic deformation invariance of Kodaira dimension for smooth projective threefolds. We give a cohomological criterion for recovering the pullback of the canonical class of a smooth model and apply it to iterated point blow-ups. This yields an invariance result for non-uniruled threefolds whose canonical classes are divisible by two modulo torsion."
+    },
+    {
+     "id": "2611.35709",
+     "kind": "new",
+     "title": "All-genus equivalence between $\\mathbb{P}^1$ and resolved conifold with diagonal and anti-diagonal actions via topological recursion",
+     "authors": "Dingkang Xiong, Jinghao Yu, Jian Zhou",
+     "categories": [
+      "math.AG",
+      "math-ph",
+      "math.MP",
+      "nlin.SI"
+     ],
+     "score": 5,
+     "tags": [
+      "gromov-witten"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We study the Liu--Yang--Zhang--Zhou (LYZZ) conjectures relating the descendant Gromov--Witten partition functions of \\(\\mathbb P^1\\) and the equivariant resolved conifold with two torus actions through linear changes of dilaton-shifted coordinates on their big phase spaces."
+    },
+    {
+     "id": "2611.35850",
+     "kind": "new",
+     "title": "Cluster type boundaries on $\\mathbb{P}^3$",
+     "authors": "Joaqu\\'in Moraga, Tomoki Oda",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 5,
+     "tags": [
+      "toric degeneration",
+      "toric"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We classify cluster type boundaries on the three-dimensional complex projective space. In other words, we classify semi-log canonical quartic surfaces $S\\subset \\mathbb{P}^3$ for which there is an open torus embedding $\\mathbb{G}_m^3 \\hookrightarrow \\mathbb{P}^3\\setminus S$."
+    },
+    {
+     "id": "2611.36446",
+     "kind": "new",
+     "title": "Toric Fano pairs with relatively large sum of Picard ranks",
+     "authors": "Zhuang He",
+     "categories": [
+      "math.AG",
+      "math.CO"
+     ],
+     "score": 5,
+     "tags": [
+      "toric",
+      "fano"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We classify polar pairs of Gorenstein toric Fano varieties of dimension $d$ whose Picard rank sum equals the minimum of the number of vertices and facets of the associated reflexive polytopes minus $d$. In view of the recently discovered upper bound on the Picard rank sum, these are the pairs closest to a simplicial-simple pair."
+    },
+    {
+     "id": "2611.35649",
+     "kind": "new",
+     "title": "Non-commutative crepant resolutions via higher rank vector bundles",
+     "authors": "Norihiro Hanihara, Yusuke Nakajima",
+     "categories": [
+      "math.AG",
+      "math.AC",
+      "math.RT"
+     ],
+     "score": 4,
+     "tags": [
+      "deligne-mumford",
+      "calabi-yau",
+      "toric"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We give a construction of non-commutative crepant resolutions (NCCRs) using tilting bundles. Given a smooth projective variety $X$ and a vector bundle $E$ whose determinant is the canonical bundle $\\omega_X$, we show that the total space of $E$ is derived equivalent to an Adams graded Calabi--Yau dg algebra $\\Gamma$ whose Gorenstein parameter is equal to the rank of $E$."
+    },
+    {
+     "id": "2611.36970",
+     "kind": "new",
+     "title": "Counting maximal subbundles on singular curves",
+     "authors": "Arkamouli Debnath",
+     "categories": [
+      "math.AG",
+      "math.AC"
+     ],
+     "score": 4,
+     "tags": [
+      "enumerative"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Counting maximal degree subbundles of a given general stable vector bundle $E$ on a smooth projective curve $C$ has been a classical enumerative question. From Segre's work in 1889 for the rank $2$ case, all the way to Holla's work in 2004 for the general case, the question is settled for smooth curves, with an explicit formula for the count. In this paper, we investigate the same question for singular curves."
+    },
+    {
+     "id": "2611.37714",
+     "kind": "new",
+     "title": "Goresky--MacPherson duality for bow varieties of affine type A",
+     "authors": "Junzhe Lyu, Richard Rimanyi",
+     "categories": [
+      "math.AG",
+      "math.RT"
+     ],
+     "score": 4,
+     "tags": [
+      "mirror symmetry"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Goresky and MacPherson observed that for certain pairs of holomorphic symplectic varieties, the arrangements of linear subspaces cut out by restriction maps to torus fixed points in degree-two equivariant cohomology are dual to each other. This \\emph{GM duality} is among the expected features of a 3d mirror (symplectic dual) pair."
+    }
+   ]
+  },
+  {
    "date": "2026-11-26",
    "total": 142,
    "papers": [

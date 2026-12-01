@@ -1,6 +1,195 @@
 {
  "days": [
   {
+   "date": "2026-12-01",
+   "total": 396,
+   "papers": [
+    {
+     "id": "2611.40305",
+     "kind": "new",
+     "title": "Gromov--Witten Theory of Smooth Pairs via Projective Bundles",
+     "authors": "Yu Wang, Fenglong You",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 20,
+     "tags": [
+      "gromov-witten",
+      "logarithmic gromov",
+      "genus zero"
+     ],
+     "people": [
+      "Fenglong You"
+     ],
+     "notes": [],
+     "snippet": "We express genus zero logarithmic Gromov-Witten invariants of a smooth pair $(X, D)$ in terms of logarithmic Gromov--Witten invariants of the corresponding projective bundle \\(P=\\mathbb P_X(\\mathcal O_X(-D)\\oplus\\mathcal O_X)\\) and one of the relative markings becomes an interior marking. This may be considered as a logarithmic version of the main result of Wang--You \\cite{WY} without a nefness assumption on $D$."
+    },
+    {
+     "id": "2611.39056",
+     "kind": "new",
+     "title": "Log Calabi-Yau compactifications of relative character varieties",
+     "authors": "Tao Su",
+     "categories": [
+      "math.AG",
+      "math.RT",
+      "math.SG"
+     ],
+     "score": 14,
+     "tags": [
+      "log calabi-yau",
+      "calabi-yau",
+      "toric",
+      "fano",
+      "genus zero"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "A folklore conjecture predicts that smooth relative character varieties admit log Calabi--Yau compactifications. Let $G$ be a connected complex reductive group and $\\Sigma$ a punctured compact Riemann surface. We study relative $G$-character varieties of $\\Sigma$ with prescribed conjugacy-class closures at the punctures, including the spectral case of fixed conjugation invariants."
+    },
+    {
+     "id": "2611.41362",
+     "kind": "new",
+     "title": "Convergence of Gromov-Witten potentials by localization",
+     "authors": "Hiroshi Iritani",
+     "categories": [
+      "math.AG",
+      "math.SG"
+     ],
+     "score": 10,
+     "tags": [
+      "gromov-witten",
+      "genus-g"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We prove that the equivariant genus-g descendant Gromov-Witten potential of a smooth projective variety X is a convergent power series in infinitely many variables for each g, provided that X is equipped with a torus action with only isolated fixed points and isolated 1-dimensional orbits."
+    },
+    {
+     "id": "2611.41615",
+     "kind": "new",
+     "title": "Surfaces with canonical hyperplane sections and their moduli spaces",
+     "authors": "Phan Quoc Bao Tran",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 9,
+     "tags": [
+      "log calabi-yau",
+      "moduli space",
+      "calabi-yau",
+      "blow up"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We construct stable log Calabi-Yau surfaces from anticanonical pairs and marked clusters on rational and elliptic ruled surfaces. First, we blow up the cluster. Then we contract by the polarization. Sometimes the cluster resolves the whole intersection of the polarization with the boundary. In this case, the boundary is contracted, and we get a log canonical surface with canonical hyperplane sections."
+    },
+    {
+     "id": "2611.38377",
+     "kind": "new",
+     "title": "Knot Categorification from Mirror Symmetry, Part III: String Theory Origin",
+     "authors": "Mina Aganagic",
+     "categories": [
+      "hep-th",
+      "math.GT",
+      "math.QA",
+      "math.RT",
+      "math.SG"
+     ],
+     "score": 8,
+     "tags": [
+      "mirror symmetry",
+      "bps state"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "In Parts I and II of this series, I provided two geometric approaches to the categorification of Chern-Simons link invariants associated to an arbitrary simply laced Lie algebra $\\mathfrak{g}$: one based on B-type branes, or coherent sheaves, the other on A-branes, or Lagrangians, related by homological mirror symmetry. The resulting theory is explicitly solvable."
+    },
+    {
+     "id": "2611.41585",
+     "kind": "new",
+     "title": "Computational Tools for Families of Elliptic Surfaces: N\\'eron-Severi and Mirror Symmetry",
+     "authors": "Charles F. Doran, James M. Jones, Eric Pichon-Pharabod, Alan Thompson",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 7,
+     "tags": [
+      "mirror symmetry"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We present some effective tools for explicit computation of N\\'eron-Severi lattices for generic members of families of elliptically fibred surfaces. As an application of this theory, we certify a computation of the N\\'eron-Severi lattice for a family of K3 surfaces associated to the tardigrade Feynman integral, originally studied by Doran, Harder, Vanhove, and Pichon-Pharabod."
+    },
+    {
+     "id": "2611.37988",
+     "kind": "new",
+     "title": "The rational Picard group of simple Hurwitz spaces",
+     "authors": "Hailin Wen",
+     "categories": [
+      "math.AG",
+      "math.AT"
+     ],
+     "score": 6,
+     "tags": [
+      "hurwitz space",
+      "moduli stack"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We prove that every line bundle on the moduli stack of connected, simply branched covers of a rational curve is torsion, for every degree $d\\ge2$ and source genus $g\\ge0$. The target is unparameterized and the branch values are unordered. Our proof combines homological stabilization with the geometry of linear series. For $d\\ge6$, we obtain a uniform range $g\\ge9$ by studying complete frames of disk covers."
+    },
+    {
+     "id": "2611.38017",
+     "kind": "new",
+     "title": "A cubic form on a cubic threefold-hyperplane pair",
+     "authors": "Gustavo Serrano Herrera",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 5,
+     "tags": [
+      "logarithmic jacobian"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "In this paper, we construct a non-degenerate cubic form for a specific class of pairs (X,Y), where X is a smooth cubic threefold and Y is a hyperplane section."
+    },
+    {
+     "id": "2611.41013",
+     "kind": "new",
+     "title": "Good minimal models and termination with scaling for compact K\\\"ahler pairs",
+     "authors": "Zhengyu Hu, Kefeng Liu",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 5,
+     "tags": [
+      "log smooth"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "The good divisorial Zariski decomposition (GZD) asserts that if $(X,B)$ is a log smooth compact K\\\"ahler pair with boundary $\\mathbb{Q}$-divisor $B$ and $K_X+B$ is pseudoeffective, then on some modification $\\mu\\colon W\\to X$ the divisorial Zariski decomposition $\\mu^*(K_X+B)\\sim_{\\mathbb{Q}} P+N$ has semiample positive part $P$. This was proved by OpenAI in a preprint."
+    },
+    {
+     "id": "2611.39075",
+     "kind": "new",
+     "title": "Residue formulas for equivariant Euler characteristics on parabolic $\\mathrm{SL}_2$- and $\\mathrm{SL}_3$-Higgs moduli spaces",
+     "authors": "Olga Trapeznikova",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 4,
+     "tags": [
+      "moduli space",
+      "wall-crossing"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We obtain explicit residue formulas for the equivariant Euler characteristics of line bundles and their twists by tautological $K$-theory classes on moduli spaces of stable strongly parabolic $\\mathrm{SL}_2$- and $\\mathrm{SL}_3$-Higgs bundles on a curve."
+    }
+   ]
+  },
+  {
    "date": "2026-11-30",
    "total": 257,
    "papers": [

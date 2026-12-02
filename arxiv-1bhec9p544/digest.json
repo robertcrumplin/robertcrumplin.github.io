@@ -1,6 +1,125 @@
 {
  "days": [
   {
+   "date": "2026-12-02",
+   "total": 244,
+   "papers": [
+    {
+     "id": "2612.02343",
+     "kind": "new",
+     "title": "The asymptotic slopes of $\\bar{M}_g$ and $\\bar{A}_g$",
+     "authors": "Benjamin Bakker, Samuel Grushevsky",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 7,
+     "tags": [],
+     "people": [
+      "Benjamin Bakker"
+     ],
+     "notes": [
+      "Benjamin Bakker is a student of Pandharipande"
+     ],
+     "snippet": "We prove that the slope of the cone of effective divisors on $\\bar{M}_g$ has order $(\\log g)^{-2}$, and in particular goes to zero, as $g\\to \\infty$. For the upper bound, we bound the volumes of divisors $s\\lambda-\\delta$ using Mirzakhani's asymptotics of Weil--Petersson volumes."
+    },
+    {
+     "id": "2612.00032",
+     "kind": "cross",
+     "title": "BV-BFV Geometry and Donaldson-Thomas Theory",
+     "authors": "Nima Moshayedi",
+     "categories": [
+      "math-ph",
+      "math.AG",
+      "math.MP"
+     ],
+     "score": 11,
+     "tags": [
+      "donaldson-thomas",
+      "expanded degeneration",
+      "moduli stack",
+      "calabi-yau"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We relate BV-BFV boundary geometry to Donaldson-Thomas theory via oriented derived Lagrangian intersections. For a Tyurin-type union $Y_0=X_0\\cup_D X_1$ of two smooth threefolds along a smooth anticanonical surface, we show that the derived moduli stack of perfect complexes on $Y_0$ is the derived Lagrangian intersection of the restriction maps $\\mathfrak M_{X_i}\\to\\mathfrak M_D$, and hence carries a $(-1)$-shifted …"
+    },
+    {
+     "id": "2612.02002",
+     "kind": "new",
+     "title": "On commutativity of the pair-of-pants product in Floer theory",
+     "authors": "Roman Krutowski",
+     "categories": [
+      "math.SG",
+      "math.DS"
+     ],
+     "score": 9,
+     "tags": [
+      "intrinsic mirror",
+      "mirror symmetry",
+      "calabi-yau"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "In this work, we study the question of commutativity of the pair-of-pants products in Floer cohomology. On a monotone or a Calabi--Yau manifold, we show that the ring of iterates of fixed point Floer cohomology $\\oplus_{k\\ge1}HF^*(\\varphi^k)$ is always commutative, allowing one to use the associated variety via the Proj construction in the context of the intrinsic mirror symmetry program of Gross and Siebert."
+    },
+    {
+     "id": "2612.00336",
+     "kind": "new",
+     "title": "Nonvanishing of modified diagonal classes via semistable reduction",
+     "authors": "Ari Shnidman, Naomi Sweeting",
+     "categories": [
+      "math.AG",
+      "math.CO",
+      "math.NT"
+     ],
+     "score": 4,
+     "tags": [
+      "stable curve",
+      "tropical"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "The Gross-Schoen modified diagonal cycle $\\Delta_e \\in \\mathrm{CH}_1(C^3)$ is one of the simplest homologically trivial algebraic cycles that is, in general, non-zero modulo algebraic equivalence. We show that if $C$ is the generic fiber of a semistable curve over a Henselian DVR, then $\\Delta_e$ maps to a combinatorial torsion invariant that one might call the ``tropical modified diagonal cycle''."
+    },
+    {
+     "id": "2612.00897",
+     "kind": "new",
+     "title": "Orbifold modular invariants of fibrations of genus three ---Castelnuovo index and Hyperelliptic degree ---",
+     "authors": "Tadashi Ashikaga",
+     "categories": [
+      "math.AG",
+      "math.CV",
+      "math.GT"
+     ],
+     "score": 4,
+     "tags": [
+      "stable curves",
+      "deligne-mumford"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We study geographical contributions of fiber germs, saying Castelnuovo-Horikawa indices, of non-hyperelliptic fibrations of genus three from the Castelnuovo line. For this purpose, the study of degree of the pull back of the hyperelliptic divisor on Deligne-Mumford compactification of genus 3 via the orbifold moduli map, saying Hyperelliptic degree, is essential."
+    },
+    {
+     "id": "2612.01447",
+     "kind": "new",
+     "title": "Riemann-Hilbert problems for flopping contractions",
+     "authors": "Naoki Koseki",
+     "categories": [
+      "math.AG",
+      "hep-th"
+     ],
+     "score": 4,
+     "tags": [
+      "donaldson-thomas"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We solve the Riemann-Hilbert problem associated to the Donaldson-Thomas theory for an arbitrary flopping contraction. Using the solution, we construct a tau function on the space of Bridgeland stability conditions."
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "total": 396,
    "papers": [

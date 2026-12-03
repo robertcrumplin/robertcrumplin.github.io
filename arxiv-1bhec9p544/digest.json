@@ -1,6 +1,108 @@
 {
  "days": [
   {
+   "date": "2026-12-03",
+   "total": 190,
+   "papers": [
+    {
+     "id": "2612.02828",
+     "kind": "new",
+     "title": "Hidden critical points of the Eguchi--Hori--Xiong mirror",
+     "authors": "Linda Chen, Elana Kalashnikov",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 10,
+     "tags": [
+      "quantum cohomology"
+     ],
+     "people": [
+      "Elana Kalashnikov"
+     ],
+     "notes": [
+      "Elana Kalashnikov is a student of Coates"
+     ],
+     "snippet": "The Eguchi--Hori--Xiong superpotential $f$ for the Grassmannian often has missing critical points: there are too few to determine the quantum cohomology ring. We show that the missing critical points can be recovered by taking a scheme-theoretic closure of the relative critical locus of an extension of $f$ by additional parameters, then specializing them."
+    },
+    {
+     "id": "2612.02662",
+     "kind": "new",
+     "title": "Semisimple orbifold quantum cohomology and blow-ups at smooth points",
+     "authors": "Alex Junior Gomez Saltachin",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 15,
+     "tags": [
+      "quantum cohomology",
+      "gromov-witten",
+      "blow-ups",
+      "del pezzo",
+      "toric"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We prove that generic semisimplicity of the $(p,p)$-part of orbifold quantum cohomology is preserved under blow-ups at smooth points of normal projective surfaces with quotient singularities, extending a theorem of Bayer. The proof uses degeneration to the normal cone to compare Gromov-Witten invariants, including those with twisted insertions."
+    },
+    {
+     "id": "2612.03537",
+     "kind": "new",
+     "title": "Degree-two Gopakumar--Vafa invariants of local curves in arbitrary genus",
+     "authors": "Yexu Xing",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 11,
+     "tags": [
+      "gopakumar-vafa",
+      "gromov-witten"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Building on the work of Davison and Koseki, we compute the full degree-two Gopakumar-Vafa polynomial in the sense of Maulik and Toda for the total space of a general rank-two bundle with canonical determinant over any smooth projective complex curve of genus at least two. The formula agrees with the local Gromov-Witten prediction of Bryan and Pandharipande."
+    },
+    {
+     "id": "2612.02600",
+     "kind": "new",
+     "title": "Pushing the boundaries: new MSW invariants for compact Calabi-Yau threefolds",
+     "authors": "Sergei Alexandrov, Soheyla Feyzbakhsh, Albrecht Klemm, Boris Pioline, Thorsten Schimannek, for the CYCLOPS collaboration",
+     "categories": [
+      "hep-th",
+      "math.AG"
+     ],
+     "score": 9,
+     "tags": [
+      "enumerative",
+      "gopakumar-vafa",
+      "calabi-yau",
+      "wall-crossing"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We announce a series of new explicit results on enumerative invariants of compact Calabi--Yau threefolds, including Gopakumar-Vafa, Pandharipande-Thomas and Donaldson-Thomas invariants. Our main target are rank 0 Donaldson-Thomas invariants, also called D4-D2-D0 indices or MSW invariants, which are expected to have precise mock modular properties, as a consequence of S-duality in string theory."
+    },
+    {
+     "id": "2612.04048",
+     "kind": "new",
+     "title": "Two proofs of the Choi-van Garrel-Katz-Takahashi conjecture",
+     "authors": "Lutian Zhao",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 5,
+     "tags": [
+      "wall-crossing",
+      "moduli space",
+      "del pezzo",
+      "blowup"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Let $\\beta$ be a nonzero effective divisor class on a smooth complex del Pezzo surface $S$, and put $w=(-K_S)\\cdot\\beta$. We give two sheaf-theoretic proofs that the Poincar\\'e polynomial of the moduli space $M_{\\beta,1}$ of stable pure one-dimensional sheaves of class $\\beta$ and Euler characteristic one is divisible by $1+q+\\cdots+q^{w-1}$."
+    }
+   ]
+  },
+  {
    "date": "2026-12-02",
    "total": 244,
    "papers": [

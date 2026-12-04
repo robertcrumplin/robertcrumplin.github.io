@@ -1,6 +1,108 @@
 {
  "days": [
   {
+   "date": "2026-12-04",
+   "total": 162,
+   "papers": [
+    {
+     "id": "2612.05264",
+     "kind": "new",
+     "title": "Three-Point Conformal Blocks in Type $A$ via Theta Bases and Laurent Phenomenon Algebras",
+     "authors": "Jiarui Fei",
+     "categories": [
+      "math.AG",
+      "math.AC",
+      "math.CO",
+      "math.RT"
+     ],
+     "score": 13,
+     "tags": [
+      "intrinsic mirror",
+      "mirrors of",
+      "toric degeneration",
+      "theta functions",
+      "toric"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "For each ordered triple of dominant integral weights of $\\mathrm{SL}_N$, we construct a theta basis of the tensor-invariant space adapted to the three-point conformal-block filtration at every level. We realize the conformal-block algebra as an upper Laurent phenomenon algebra and use its mutation charts in the construction."
+    },
+    {
+     "id": "2612.05298",
+     "kind": "new",
+     "title": "Refined attractor Donaldson--Thomas invariants of local toric del Pezzo surfaces and local $\\mathrm{PdP}_2$",
+     "authors": "Yexu Xing",
+     "categories": [
+      "math.AG",
+      "math.RT"
+     ],
+     "score": 11,
+     "tags": [
+      "donaldson-thomas",
+      "del pezzo",
+      "toric"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "For each smooth toric del Pezzo surface $S$, we compute the refined attractor Donaldson--Thomas invariants of a quiver with potential for $\\operatorname{Tot}(K_S)$. They equal $1$ at the vertex simples, $-y^3-b_2(S)y-y^{-1}$ at positive multiples of the all-ones vector, and zero in all other nonzero degrees."
+    },
+    {
+     "id": "2612.06179",
+     "kind": "new",
+     "title": "Tropicalization and functional renormalization group",
+     "authors": "Dario Benedetti",
+     "categories": [
+      "hep-th",
+      "math-ph",
+      "math.MP"
+     ],
+     "score": 7,
+     "tags": [
+      "tropicalization",
+      "tropical"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Tropicalization of scalar field theory amounts to replacing the Symanzik polynomials appearing in the parametric representation of Feynman integrals with their so-called tropical approximation, where the sum is replaced by a maximization."
+    },
+    {
+     "id": "2612.06104",
+     "kind": "new",
+     "title": "Gizatullin's problem for K3 surfaces in Fano threefolds",
+     "authors": "Michela Artebani, Alice Garbagnati, Daniela Paiva",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 5,
+     "tags": [
+      "fano",
+      "del pezzo",
+      "blow-ups"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We formulate and study a version of Gizatullin's problem for anticanonical K3 surfaces in Fano threefolds: given a smooth K3 surface $S \\in |-K_Y|$, we ask which automorphisms of $S$ are induced by birational self-maps of the ambient threefold $Y$."
+    },
+    {
+     "id": "2612.06115",
+     "kind": "new",
+     "title": "Refined $b$-conjecture, Hurwitz theory and Hilbert schemes",
+     "authors": "Sergey Mozgovoy",
+     "categories": [
+      "math.AG",
+      "math.CO"
+     ],
+     "score": 5,
+     "tags": [
+      "hurwitz theor"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We study the equivariant intersection theory of Hilbert schemes of points on the affine plane and its connections with Jack symmetric functions and Hurwitz theory. We formulate two-parameter positivity conjectures for cup-product coefficients and connected correlators, and prove their integrality. We show that our conjectures are refinements of the matching--Jack and $b$-conjectures."
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "total": 190,
    "papers": [

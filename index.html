@@ -16,13 +16,14 @@
     --dA: #1d7c74;   /* blowup figure: D₁ and its ray in the cone */
     --dB: #4b58a8;   /* D₂ and its ray */
     --exc: #c62f27;  /* the exceptional curve E and the diagonal ray */
+    --rs0: #2e8540;  /* root stack figure: D's colour before it turns red */
     --serif: "STIX Two Text", "Latin Modern Roman", "Cambria", "Georgia", "Times New Roman", serif;
   }
   @media (prefers-color-scheme: dark) {
     :root {
       --paper: #151517; --ink: #ebe9e4; --muted: #9a989d; --rule: #34333a;
       --c1: #ec8a62; --c2: #56b8ad; --accent: #f09a75;
-      --dA: #56b8ad; --dB: #9aa3ea; --exc: #f2776a;
+      --dA: #56b8ad; --dB: #9aa3ea; --exc: #f2776a; --rs0: #6cc070;
     }
   }
   * { box-sizing: border-box; }
@@ -65,6 +66,11 @@
   .replay { font: inherit; color: var(--muted); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline dotted; }
   .figref { color: var(--muted); text-decoration: underline dotted; text-underline-offset: 2px; white-space: nowrap; }
   .figref:hover { color: var(--ink); }
+  /* an inverse limit: a left arrow under "lim" */
+  .plim { position: relative; display: inline-block; line-height: 1; }
+  .plim::after { content: ''; position: absolute; left: .08em; right: .04em; bottom: -.28em; height: .3em;
+                 background: no-repeat left center / 100% 100% url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 6' preserveAspectRatio='none'%3E%3Cpath d='M40 3H1M5 .4 1 3l4 2.6' fill='none' stroke='%237a787d' stroke-width='1'/%3E%3C/svg%3E"); }
+  @media (prefers-color-scheme: dark) { .plim::after { filter: brightness(1.3); } }
   /* on wide screens, keep the taller figures short enough that the top of the bio shows below */
   @media (min-width: 641px) { .fig { max-height: 250px; } }
 
@@ -137,6 +143,13 @@
   .wall     { fill: none; stroke: var(--exc); stroke-width: 2.2; stroke-linecap: round; }
   .bline    { fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linecap: round; }
   .barrow   { fill: var(--ink); stroke: var(--ink); stroke-width: 1; stroke-linejoin: round; }
+  /* the root stack figure (D's colour and width are set by script) */
+  .rdiv     { fill: none; stroke-linecap: round; }
+  .rloop    { fill: none; stroke: var(--ink); stroke-width: 1.6; stroke-linecap: round; }
+  .rhead    { fill: var(--ink); }
+  .lab.rnum { font-size: 15px; }
+  .rbar     { fill: none; stroke-width: 1.2; }
+  .lab.rDlab { fill: var(--exc); }  .tilde.rDlab, .rDbar { stroke: var(--exc); }  .lab.rsmall { font-size: 15px; }
   .lit.wall, .lit.bline { stroke-width: 3; }  .lit.fanray { stroke-width: 2.2; }
   .lit.sph, .lit.tedge { stroke-width: 3; }  .lit.rarc { stroke-width: 2.4; }
   .lit.dcurve { stroke-width: 3.3; }  .lit.ecurve { stroke-width: 3.5; }  .lit.blob { stroke-width: 2.3; }
@@ -248,6 +261,13 @@
         leaving just the main component.
         <button class="replay" type="button">replay</button> ·
         <a class="figref" href="https://arxiv.org/abs/1908.04706" title="N. Nabijou and D. Ranganathan, Gromov–Witten theory with maximal contacts, Forum Math. Sigma 10 (2022)" target="_blank" rel="noopener">Nabijou–Ranganathan 2022</a>
+      </span>
+      <span class="default" data-fig="root" hidden>
+        The root stack <i>X<sub>D,r</sub></i> of a smooth pair (<i>X</i>|<i>D</i>) gives each point of <i>D</i> isotropy μ<sub><i>r</i></sub>.
+        In the limit you get the infinite root stack <i>X</i><sub><i>D</i>,∞</sub>&nbsp;=&nbsp;<span class="plim">lim</span><sub><i>r</i></sub>&nbsp;<i>X<sub>D,r</sub></i>,
+        a pro-algebraic stack, with isotropy <span class="plim">lim</span><sub><i>r</i></sub>&nbsp;μ<sub><i>r</i></sub>&nbsp;=&nbsp;ℤ̂(1) along <i>D</i>.
+        <button class="replay" type="button">replay</button> ·
+        <a class="figref" href="https://arxiv.org/abs/1410.1164" title="M. Talpo and A. Vistoli, Infinite root stacks and quasi-coherent sheaves on logarithmic schemes, Proc. Lond. Math. Soc. 116 (2018)" target="_blank" rel="noopener">Talpo–Vistoli 2018</a>
       </span>
       <span class="hint" id="hint" aria-hidden="true"></span>
     </figcaption>
@@ -529,13 +549,17 @@ const SLOTS = {
   fan:     { page: 'tropical', sym: 'ℝ² and its fan' },
   scat:    { page: 'research', sym: 'scattering diagram' },
   blines:  { page: 'teaching', sym: 'broken lines' },
+  // the root stack figure
+  rootX:   { page: 'about',    sym: 'root stacks' },
+  rootD:   { page: 'toric',    sym: 'D' },
+  iso:     { page: 'research', sym: 'μᵣ at p' },
 };
 // Set to '_blank' (or '_top') when the figure is embedded in an iframe, e.g. a Google Sites
 // "Embed code" box. That turns off the in-page panels and makes the links plain links.
 const LINK_TARGET = null;
 const SPEED = 1;   // >1 makes the intro faster
 // How often the page opens on each figure (they should add up to 1).
-const ODDS = { degeneration: 1 / 2, blowup: 1 / 6, vz: 1 / 6, scatter: 1 / 6 };
+const ODDS = { degeneration: 1 / 2, blowup: 1 / 8, vz: 1 / 8, scatter: 1 / 8, root: 1 / 8 };
 
 /* =====================================================================
    2. DRAWING HELPERS (used by both figures)
@@ -556,7 +580,7 @@ const T_ = s => (s / SPEED).toFixed(2) + 's';
 const dly = (s, dur) => `--d:${T_(s)}` + (dur ? `;--dur:${T_(dur)}` : '');
 
 // math label: parts = [[text, kind], ...], kind a list of words: 'i' (italic), 'sub', 'sup', and an accent
-// over the first letter, 'tilde' or 'bar'
+// over the first letter, 'tilde', 'bar' or 'hat', or 'projlim' for an inverse-limit arrow under the whole part
 function mathText(parent, x, y, parts, { anchor = 'middle', cls = '', style, g } = {}) {
   const t = el('text', { x, y, class: 'lab dim ' + cls, 'text-anchor': anchor, style, 'data-g': g }, parent);
   let off = 0;                                       // how far the text is currently shifted down
@@ -567,6 +591,8 @@ function mathText(parent, x, y, parts, { anchor = 'middle', cls = '', style, g }
     if (want !== off) { ts.setAttribute('dy', want - off); off = want; }
     if (k.includes('tilde')) ts.dataset.tilde = 'tilde';
     if (k.includes('bar')) ts.dataset.tilde = 'bar';
+    if (k.includes('hat')) ts.dataset.tilde = 'hat';
+    if (k.includes('projlim')) ts.dataset.tilde = 'projlim';   // an arrow under the whole word, pointing left
     ts.textContent = s;
   }
   return t;
@@ -580,10 +606,16 @@ function placeTildes() {
     for (const ts of t.querySelectorAll('tspan')) {
       if (ts.dataset.tilde) {
         let b; try { b = t.getExtentOfChar(idx); } catch { b = null; }
-        if (b) {
+        if (b && ts.dataset.tilde === 'projlim') {
+          let e; try { e = t.getExtentOfChar(idx + ts.textContent.length - 1); } catch { e = b; }
+          const x0 = b.x + 0.02 * fs, x1 = e.x + e.width - 0.02 * fs, y = base + 0.2 * fs, h = 0.13 * fs;
+          el('path', { class: 'tilde ' + [...t.classList].filter(c => c !== 'lab').join(' '), 'data-g': t.getAttribute('data-g'),
+                       d: `M${P(x1, y)}L${P(x0, y)}M${P(x0 + 1.3 * h, y - h)}L${P(x0, y)}L${P(x0 + 1.3 * h, y + h)}` }, t.parentNode);
+        } else if (b) {
           const it = ts.classList.contains('i'), cx = b.x + b.width / 2 + (it ? 0.1 : 0) * fs, ty = base - 0.85 * fs;
           const w = (ts.dataset.tilde === 'bar' ? 0.62 : 0.46) * fs, a = 0.06 * fs;
-          const d = ts.dataset.tilde === 'bar' ? `M${P(cx - w / 2, ty)}L${P(cx + w / 2, ty)}`
+          const d = ts.dataset.tilde === 'hat' ? `M${P(cx - 0.21 * fs, ty + 0.1 * fs)}L${P(cx, ty - 0.07 * fs)}L${P(cx + 0.21 * fs, ty + 0.1 * fs)}`
+            : ts.dataset.tilde === 'bar' ? `M${P(cx - w / 2, ty)}L${P(cx + w / 2, ty)}`
             : `M${P(cx - w / 2, ty + 0.6 * a)}C${P(cx - w / 4, ty - 1.9 * a)} ${P(cx + w / 4, ty + 1.9 * a)} ${P(cx + w / 2, ty - 0.6 * a)}`;
           el('path', { class: 'tilde ' + [...t.classList].filter(c => c !== 'lab').join(' '), 'data-g': t.getAttribute('data-g'), d },
              t.parentNode);
@@ -1789,6 +1821,238 @@ function scatterFigure() {
 }
 
 /* =====================================================================
+   4e. FIGURE E: the infinite root stack of a smooth pair (X|D)
+   ===================================================================== */
+function rootFigure() {
+  /* ---------------------------------------------------------------------
+     A surface X with a smooth divisor D and a point p on D, with a loop at p for its isotropy group.
+     Taking the r-th root stack X_{D,r} changes nothing away from D and gives each point of D the
+     isotropy group μ_r. r runs through 1, 2, 6, 24, …, n!, faster and faster (this sequence is cofinal
+     for divisibility, so its limit is the whole infinite root stack); the subscript of μ_r rolls like a
+     counter, and D gets thinner and goes from green to red. Then X_{D,r} becomes the infinite root stack
+     X_{D,∞} = lim_r X_{D,r}, whose isotropy along D is lim_r μ_r = Ẑ(1).
+     --------------------------------------------------------------------- */
+  const PAIR = {
+    blob: [[-118, -4], [-100, -54], [-40, -78], [36, -74], [98, -48], [122, 2], [100, 52], [30, 74], [-48, 72], [-104, 42]],
+    D: { from: [-140, 30], to: [146, -6], bow: -14 },     // the divisor: a gentle arc, clipped to the surface
+    p: 0.42,                                              // where p sits along D
+    Dlab: [128, -18], frac: [129, -26], labelY: 112,       // frac: the left end of D/r's fraction bar
+  };
+  // The counter scrolls continuously: its position σ(t) is smooth and accelerating, the k-th value (r = (k+1)!) passing
+  // after first·(1 - ratio^k)/(1 - ratio) seconds, so it never rests on a number and runs off to infinity at T.inf.
+  const SCROLL = { first: 0.6, ratio: 0.8, max: 30 };
+  const WIDTH = [5, 1.1];                                // D's stroke width, from thick to thin
+
+  const along = s => {                                    // a point of D, s ∈ [0, 1]
+    const [a, b] = [PAIR.D.from, PAIR.D.to], dx = b[0] - a[0], dy = b[1] - a[1], n = Math.hypot(dx, dy);
+    const bump = 4 * s * (1 - s) * PAIR.D.bow;
+    return [a[0] + s * dx - bump * dy / n, a[1] + s * dy + bump * dx / n];
+  };
+  function blobD(pts) {
+    const n = pts.length, q = i => pts[(i + n) % n];
+    let d = 'M' + P(...pts[0]);
+    for (let i = 0; i < n; i++) {
+      const p0 = q(i - 1), p1 = q(i), p2 = q(i + 1), p3 = q(i + 2);
+      d += 'C' + P(p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6) + ' '
+               + P(p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6) + ' ' + P(...p2);
+    }
+    return d + 'Z';
+  }
+  const fact = k => { let f = 1n; for (let i = 2n; i <= BigInt(k); i++) f *= i; return f.toString(); };
+
+  const T = { start: 2.4 };
+  T.inf = T.start + SCROLL.first / (1 - SCROLL.ratio);
+  const sigma = t => {                                   // how many values have scrolled past by time t
+    const c = (1 - SCROLL.ratio) / SCROLL.first, x = 1 - c * (t - T.start);
+    if (t <= T.start) return 0;
+    return x <= 1e-9 ? SCROLL.max : Math.min(SCROLL.max, Math.log(x) / Math.log(SCROLL.ratio));
+  };
+  T.fade = [T.inf - 0.5, T.inf];                         // μ_r fades out while its subscript is still whooshing upwards
+  T.lim = [T.inf - 0.15, T.inf + 0.45];                  // ... and the infinite root stack, with Ẑ(1), comes in
+  T.end = T.inf + 1.4;
+  T.drawn = 2.6;                                         // when the CSS-drawn first picture is complete
+
+  // D's colour: from --rs0 (green) to --exc (red), the short way round through yellow and orange
+  function hsl(hex) {
+    const m = hex.trim().match(/^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i);
+    if (!m) return [130, 0.5, 0.35];
+    const [r, g, b] = m.slice(1).map(h => parseInt(h, 16) / 255), mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2;
+    if (mx === mn) return [0, 0, l];
+    const d = mx - mn, s = l > 0.5 ? d / (2 - mx - mn) : d / (mx + mn);
+    const h = mx === r ? (g - b) / d + (g < b ? 6 : 0) : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+    return [h * 60, s, l];
+  }
+  let C0, C1;
+  const colour = u => {
+    let h1 = C1[0]; while (h1 > C0[0]) h1 -= 360;       // green, yellow, orange, red
+    const h = C0[0] + (h1 - C0[0]) * u, s = C0[1] + (C1[1] - C0[1]) * u, l = C0[2] + (C1[2] - C0[2]) * u;
+    return `hsl(${((h % 360) + 360) % 360} ${(100 * s).toFixed(1)}% ${(100 * l).toFixed(1)}%)`;
+  };
+
+  /* ---------------------------------------------------------------------
+     Building the SVG
+     --------------------------------------------------------------------- */
+  const linkOr = (parent, key, light = key) => SLOTS[key] ? figLink(parent, key, light) : el('g', {}, parent);
+  function swapLabel(parent, x, y, partsList, d, { cls = 'name', g, anchor } = {}) {
+    // several labels in the same place; the first fades in with the intro, the others are faded by script
+    const outer = el('g', { class: 'fade', style: dly(d) }, parent);
+    return partsList.map(parts => { const inner = el('g', {}, outer); mathText(inner, x, y, parts, { cls, g, anchor }); return inner; });
+  }
+  const Xr = [['X', 'i'], ['D', 'i sub'], [',', 'sub'], ['r', 'i sub']];
+
+  let S = null, clipN = 0;
+  function build() {
+    svg.replaceChildren();
+    const css = getComputedStyle(document.documentElement);
+    C0 = hsl(css.getPropertyValue('--rs0') || '#2e8540'); C1 = hsl(css.getPropertyValue('--exc') || '#c62f27');
+    const A = el('g', {}, svg);
+
+    // ---- the pair ----
+    const clip = 'rootclip' + (clipN++);
+    el('path', { d: blobD(PAIR.blob) }, el('clipPath', { id: clip }, A));
+    const Xa = linkOr(A, 'rootX', 'rX');
+    el('path', { class: 'blobfill fade fitme', d: blobD(PAIR.blob), style: dly(0.3) }, Xa);
+    el('path', { class: 'blob dim draw', d: blobD(PAIR.blob), pathLength: 1, 'data-g': 'rX', style: dly(0, 1.0) }, Xa);
+    const names = swapLabel(Xa, 0, PAIR.labelY, [
+      [['(', ''], ['X', 'i'], ['|', ''], ['D', 'i'], [')', '']],
+      Xr,
+      [['X', 'i'], ['D', 'i sub'], [',∞', 'sub'], [' = ', ''], ['lim', 'projlim'], ['r', 'i sub'], [' ', ''], ...Xr],
+    ], 1.4, { g: 'rX' });
+
+    const Dpts = []; for (let i = 0; i <= 48; i++) Dpts.push(along(i / 48));
+    const Da = linkOr(A, 'rootD', 'rD'), inside = el('g', { 'clip-path': `url(#${clip})` }, Da);
+    el('path', { class: 'hitline', d: poly(Dpts) }, inside);
+    const Dline = el('path', { class: 'rdiv dim draw', d: poly(Dpts), pathLength: 1, 'data-g': 'rD', style: dly(0.6, 0.7) }, inside);
+    const Dwrap = el('g', { class: 'fade', style: dly(1.2) }, Da);
+    const Dplain = el('g', {}, Dwrap), Dfrac = el('g', { opacity: 0 }, Dwrap);
+    const Dlab = mathText(Dplain, ...PAIR.Dlab, [['D', 'i']], { anchor: 'start', g: 'rD' });
+    // D/r: the numerator, a bar that widens with the denominator, and the denominator scrolling in its own window
+    const [fx, fy] = PAIR.frac;
+    const Dnum = mathText(Dfrac, fx + 8.5, fy - 6, [['D', 'i']], { g: 'rD' });
+    const Dbar = el('path', { class: 'rbar dim', 'data-g': 'rD' }, Dfrac);
+    const dwin = 'rootdwin' + (clipN++);
+    el('rect', { x: fx - 4, y: fy + 1.5, width: 400, height: 22 }, el('clipPath', { id: dwin }, Dfrac));
+    const droll = el('g', { 'clip-path': `url(#${dwin})` }, Dfrac);
+    const den = () => el('text', { class: 'lab dim rnum', x: fx + 8.5, y: fy + 16, 'text-anchor': 'middle', 'data-g': 'rD' }, droll);
+    const dnxt = den(), dcur = den();
+    // in the limit: lim←_r D/r
+    const Dlim = el('g', { opacity: 0 }, Dwrap);
+    const limT = mathText(Dlim, fx, fy + 5.5, [['lim', 'projlim'], ['r', 'i sub']], { anchor: 'start', cls: 'rDlab', g: 'rD' });
+    const lc = fx + limT.getBBox().width + 11;
+    mathText(Dlim, lc, fy - 6, [['D', 'i']], { cls: 'rDlab', g: 'rD' });
+    el('path', { class: 'rbar rDbar dim', 'data-g': 'rD', d: `M${P(lc - 8, fy)}L${P(lc + 8, fy)}` }, Dlim);
+    mathText(Dlim, lc, fy + 16, [['r', 'i']], { cls: 'rDlab rsmall', g: 'rD' });
+
+    // ---- p, and the loop at p for its isotropy group ----
+    const [px, py] = along(PAIR.p);
+    const Ia = linkOr(A, 'iso', 'iso');
+    const s0 = [px - 5, py - 7], c1 = [px - 50, py - 62], c2 = [px + 44, py - 66], e0 = [px + 6, py - 8];
+    el('path', { class: 'rloop dim draw', 'data-g': 'iso', pathLength: 1, style: dly(1.6, 0.6),
+                 d: `M${P(...s0)}C${P(...c1)} ${P(...c2)} ${P(...e0)}` }, Ia);
+    const ha = Math.atan2(e0[1] - c2[1], e0[0] - c2[0]);
+    const hp = (dx, dy) => P(e0[0] + dx * Math.cos(ha) - dy * Math.sin(ha), e0[1] + dx * Math.sin(ha) + dy * Math.cos(ha));
+    el('path', { class: 'rhead dim fade', 'data-g': 'iso', d: `M${hp(1.5, 0)}L${hp(-7.5, -3.6)}L${hp(-7.5, 3.6)}Z`, style: dly(2.1) }, Ia);
+    el('circle', { class: 'pt dim pop', cx: px, cy: py, r: 3.8, 'data-g': 'iso', style: dly(1.3) }, Ia);
+    mathText(el('g', { class: 'fade', style: dly(1.4) }, Ia), px - 3, py + 23, [['p', 'i']], { g: 'iso' });
+
+    // the label: μ, with a subscript that rolls like a counter (in a clipped window), and later Ẑ(1)
+    const lx = px + 30, ly = py - 52;
+    const labs = el('g', { class: 'fade', style: dly(2.0) }, Ia);
+    const muG = el('g', {}, labs), hatG = el('g', { opacity: 0 }, labs);
+    mathText(muG, lx, ly, [['μ', '']], { anchor: 'end', g: 'iso' });
+    const win = 'rootwin' + (clipN++);
+    el('rect', { x: lx, y: ly - 12, width: 260, height: 26 }, el('clipPath', { id: win }, muG));
+    const roll = el('g', { 'clip-path': `url(#${win})` }, muG);
+    const num = () => el('text', { class: 'lab dim rnum', x: lx + 0.5, y: ly + 6, 'data-g': 'iso' }, roll);
+    const cur = num(), nxt = num();
+    mathText(hatG, lx - 12, ly, [['ℤ', 'hat'], ['(1)', '']], { anchor: 'start', g: 'iso' });
+
+    S = { names, Dline, Dlab, cur, nxt, muG, hatG, rollH: 17, shown: null,
+          Dplain, Dfrac, Dlim, Dnum, Dbar, dcur, dnxt, fx, fy };
+    setState(0);
+    placeTildes();
+    // fit the viewBox around the content
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    svg.querySelectorAll('.fitme, text').forEach(n => {
+      if (n.closest('[clip-path]') && n.classList.contains('rnum')) return;   // the long counter can spill out
+      const b = n.getBBox(), m = n.getCTM(), r = svg.getCTM();
+      for (const [x, y] of [[b.x, b.y], [b.x + b.width, b.y + b.height]]) {
+        const q = new DOMPoint(x, y).matrixTransform(r.inverse().multiply(m));
+        x0 = Math.min(x0, q.x); y0 = Math.min(y0, q.y); x1 = Math.max(x1, q.x); y1 = Math.max(y1, q.y);
+      }
+    });
+    const pad = 14;
+    svg.setAttribute('viewBox', [x0 - pad, y0 - pad, x1 - x0 + 2 * pad, y1 - y0 + 2 * pad].map(v => v.toFixed(1)).join(' '));
+    svg.querySelectorAll('.fig-link').forEach(a => { const t = a.querySelector('text'); if (t) addHit(a, 8, t); wireLink(a); });
+  }
+
+  /* ---------------------------------------------------------------------
+     State at time t (seconds); everything after the CSS-drawn first picture is driven from here.
+     --------------------------------------------------------------------- */
+  function setState(t) {
+    const u = ease(clamp01((t - T.start) / (T.inf - T.start)));
+    const col = colour(u);
+    S.Dline.style.stroke = col;
+    for (const n of [S.Dlab, S.Dnum, S.dcur, S.dnxt]) n.style.fill = col;
+    S.Dbar.style.stroke = col;
+    S.Dline.style.strokeWidth = (WIDTH[0] + (WIDTH[1] - WIDTH[0]) * u).toFixed(2);
+
+    // the scrolling subscript: value k (r = (k+1)!) slides down and out as value k+1 slides in from above
+    const sg = Math.min(sigma(t), SCROLL.max - 1e-6), k = Math.floor(sg), ph = sg - k, h = S.rollH;
+    if (S.shown !== k) {
+      S.nxt.textContent = S.dnxt.textContent = fact(k + 1); S.cur.textContent = S.dcur.textContent = fact(k + 2); S.shown = k;
+      let w = 0; try { w = Math.max(S.dcur.getComputedTextLength(), S.dnxt.getComputedTextLength()); } catch { w = 0; }
+      // the bar is as wide as the widest of D and the denominators, and grows to the right from a fixed left end;
+      // D and the denominators stay centred over it
+      const half = Math.max(8.5, w / 2 + 2.5), c = S.fx + half;
+      S.Dbar.setAttribute('d', `M${P(S.fx, S.fy)}L${P(S.fx + 2 * half, S.fy)}`);
+      for (const n of [S.Dnum, S.dcur, S.dnxt]) n.setAttribute('x', c.toFixed(1));
+    }
+    for (const [n, o] of [[S.dnxt, 1 - ph], [S.dcur, ph]]) {
+      n.setAttribute('transform', `translate(0 ${(n === S.dnxt ? h * ph : -h * (1 - ph)).toFixed(2)})`);
+      n.setAttribute('opacity', o.toFixed(3));
+    }
+    S.nxt.setAttribute('transform', `translate(0 ${(h * ph).toFixed(2)})`);
+    S.nxt.setAttribute('opacity', (1 - ph).toFixed(3));
+    S.cur.setAttribute('transform', `translate(0 ${(-h * (1 - ph)).toFixed(2)})`);
+    S.cur.setAttribute('opacity', ph.toFixed(3));
+
+    // labels: (X|D) → X_{D,r} → X_{D,∞} = lim X_{D,r}, and μ_r → Ẑ(1)
+    const a = clamp01((t - T.start + 0.1) / 0.4), b = ease(clamp01((t - T.lim[0]) / (T.lim[1] - T.lim[0])));
+    const f = clamp01((t - T.fade[0]) / (T.fade[1] - T.fade[0]));
+    [1 - a, a * (1 - b), b].forEach((v, i) => S.names[i].setAttribute('opacity', v.toFixed(3)));
+    S.muG.setAttribute('opacity', (1 - f * f).toFixed(3));
+    S.Dfrac.setAttribute('opacity', (a * (1 - f * f)).toFixed(3));        // D → D/r → (fading out with μ_r) → lim D/r
+    S.Dplain.setAttribute('opacity', (1 - a).toFixed(3));
+    S.Dlim.setAttribute('opacity', b.toFixed(3));
+    S.hatG.setAttribute('opacity', b.toFixed(3));
+  }
+
+  function playIntro() {
+    cancelAnimationFrame(raf); clearTimeout(introTimer);
+    if (reduceMotion()) { svg.classList.remove('intro'); S.shown = null; setState(T.end); return; }
+    svg.classList.remove('intro'); void svg.getBoundingClientRect(); svg.classList.add('intro');
+    S.shown = null; setState(0);
+    const start = performance.now();
+    const step = now => {
+      const t = (now - start) / 1000 * SPEED;
+      setState(t);
+      if (t < T.end) raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+    introTimer = setTimeout(() => svg.classList.remove('intro'), 1000 * T.drawn / SPEED);
+  }
+
+  return {
+    label: 'A surface X with a smooth divisor D and a point p on D, with a looping arrow at p labelled by its isotropy group. '
+         + 'Taking the r-th root stack for r = 1, 2, 6, 24, 120 and so on, faster and faster, makes the isotropy group the '
+         + 'r-th roots of unity, whose label rolls over like a counter, while D gets thinner and turns from green to red. '
+         + 'In the limit this is the infinite root stack, and the isotropy group at p is the profinite completion of the integers.',
+    build, play: playIntro, finish: () => { S.shown = null; setState(T.end); },
+  };
+}
+
+/* =====================================================================
    5. HOVER: light up the pieces that correspond to the hovered label
    (D_j ↔ its vanishing cycles ↔ nodes on it ↔ edges of Γ over it; x_i ↔ vertex and leg)
    ===================================================================== */
@@ -1906,8 +2170,8 @@ document.querySelectorAll('[data-panel]').forEach(a => a.addEventListener('click
 }));
 
 // Which figure: chosen at random with the probabilities in ODDS.
-// …/?fig=degeneration, …/?fig=blowup, …/?fig=vz or …/?fig=scatter shows that one.
-const FIGURES = { degeneration: degenerationFigure, blowup: blowupFigure, vz: vzFigure, scatter: scatterFigure };
+// …/?fig=degeneration, …/?fig=blowup, …/?fig=vz, …/?fig=scatter or …/?fig=root shows that one.
+const FIGURES = { degeneration: degenerationFigure, blowup: blowupFigure, vz: vzFigure, scatter: scatterFigure, root: rootFigure };
 const asked = new URLSearchParams(location.search).get('fig');
 const figName = FIGURES[asked] ? asked : (() => {
   let r = Math.random();

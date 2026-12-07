@@ -1,6 +1,83 @@
 {
  "days": [
   {
+   "date": "2026-12-07",
+   "total": 161,
+   "papers": [
+    {
+     "id": "2612.06355",
+     "kind": "cross",
+     "title": "Unfolding the charts",
+     "authors": "Andrei Okounkov",
+     "categories": [
+      "math.HO",
+      "math.AG"
+     ],
+     "score": 6,
+     "tags": [],
+     "people": [
+      "Andrei Okounkov"
+     ],
+     "notes": [],
+     "snippet": "This is a popular article about the work of John Pardon, 2026 Fields medalist."
+    },
+    {
+     "id": "2612.07607",
+     "kind": "new",
+     "title": "Thom-Sebastiani sums for fiber products of matrix factorizations and the gluing of toric Landau-Ginzburg models",
+     "authors": "Victor Ibrahim Santos El Adji",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 16,
+     "tags": [
+      "landau-ginzburg",
+      "quantum period",
+      "mirrors of",
+      "toric",
+      "del pezzo"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We compare the matrix factorization category of a potential restricted to a fiber product $X \\times_Z Y$ with that of the Thom-Sebastiani sum on $X \\times Y$: when the sum splits formally along the critical points with vanishing Lagrange multiplier as the restricted potential plus a normal singularity, the supported category of the sum is, after idempotent completion, the category of these points tensored with that …"
+    },
+    {
+     "id": "2612.06709",
+     "kind": "new",
+     "title": "Metabelian geometry of hyperbolic curves I",
+     "authors": "Naganori Yamaguchi",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 6,
+     "tags": [
+      "punctured curve",
+      "genus one"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We show that the geometrically metabelian fundamental group determines a hyperbolic curve over a field finitely generated over $\\mathbb{Q}$, excluding once-punctured curves of genus one. The curve isomorphism is uniquely determined by the induced isomorphism on geometric abelianizations. We give a counterexample in the excluded case and prove the three-step solvable version for all hyperbolic curves."
+    },
+    {
+     "id": "2612.07205",
+     "kind": "new",
+     "title": "Homological actions of anti-symplectic involutions on toric del Pezzo surfaces",
+     "authors": "Jo\\'{e} Brendel, Joontae Kim, Jiyeon Moon",
+     "categories": [
+      "math.SG"
+     ],
+     "score": 5,
+     "tags": [
+      "del pezzo",
+      "toric"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We study anti-symplectic involutions on toric del Pezzo surfaces. Our main result is a full classification of their possible actions on homology and of the diffeomorphism type of their fixed point set, completing the study started by the authors in \\cite{BrKiMo23}. Our results show that these classifications agree with the corresponding classifications in (real) algebraic geometry."
+    }
+   ]
+  },
+  {
    "date": "2026-12-04",
    "total": 162,
    "papers": [

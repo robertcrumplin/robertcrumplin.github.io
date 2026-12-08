@@ -1,6 +1,199 @@
 {
  "days": [
   {
+   "date": "2026-12-08",
+   "total": 311,
+   "papers": [
+    {
+     "id": "2612.09614",
+     "kind": "new",
+     "title": "Permutation-equivariant String and Dilaton equations in quantum K-theory",
+     "authors": "Kamyar Amini, You-Cheng Chou, Leo Herr, Y. -P. Lee",
+     "categories": [
+      "math.AG",
+      "math.KT"
+     ],
+     "score": 13,
+     "tags": [
+      "quantum k-theory"
+     ],
+     "people": [
+      "Leo Herr"
+     ],
+     "notes": [],
+     "snippet": "We prove a completely permutation-equivariant version of the string and dilaton equations in quantum $K$-theory for all genera."
+    },
+    {
+     "id": "2612.10076",
+     "kind": "new",
+     "title": "Multiplicative decomposition theorem via deformation quantizations",
+     "authors": "Davesh Maulik, Junliang Shen, Qizheng Yin",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 7,
+     "tags": [],
+     "people": [
+      "Davesh Maulik",
+      "Junliang Shen"
+     ],
+     "notes": [
+      "Junliang Shen is a student of Pandharipande"
+     ],
+     "snippet": "In this paper, we study the interaction between the decomposition theorem and cup-product for abelian fibrations. For dualizable abelian fibrations, we introduce a purity condition for the convolution object and prove it implies the existence of a multiplicative decomposition. This provides a framework unifying abelian schemes and Lagrangian fibrations."
+    },
+    {
+     "id": "2612.09443",
+     "kind": "cross",
+     "title": "Representations of quantum cluster algebras via branes and mirror symmetry",
+     "authors": "Yat-Hin Suen, YuTung Yau",
+     "categories": [
+      "math-ph",
+      "math.AG",
+      "math.MP",
+      "math.QA",
+      "math.RT",
+      "math.SG"
+     ],
+     "score": 13,
+     "tags": [
+      "mirror symmetry",
+      "cluster algebra",
+      "syz"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Under a non-degeneracy and integrality assumption on Fock--Goncharov dual cluster varieties $\\mathcal A_\\Gamma$ and $\\mathcal X_{\\Gamma^\\vee}$, we construct space-filling coisotropic A-branes $\\mathcal B_{cc}^{(k)}$ on $\\mathcal X_{\\Gamma^\\vee}$ and proposed mirror B-branes $\\check{\\mathcal B}_{cc}^{(k)}$ on $\\mathcal A_\\Gamma$, for each level $k \\in\\mathbb{Z}_{>0}$."
+    },
+    {
+     "id": "2612.11623",
+     "kind": "new",
+     "title": "The covering genus of the moduli space of curves",
+     "authors": "Gavril Farkas",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 10,
+     "tags": [
+      "moduli space of curves",
+      "moduli space",
+      "genus g"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Harris and Mumford famously showed that the moduli space M_g of curves of large genus g is a variety of general type. In particular, there is no rational curve passing through a general point of the moduli space, that is, the covering genus of M_g is positive."
+    },
+    {
+     "id": "2612.08734",
+     "kind": "new",
+     "title": "Tropical algebraic dimensions",
+     "authors": "Shu Kawaguchi, Kazuhiko Yamaki",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 9,
+     "tags": [
+      "tropical variet",
+      "tropicalization",
+      "tropical"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Translating algebraic independence into tropical language yields the notion of tropical algebraic independence. Using this, we introduce the notion of tropical algebraic dimensions for certain classes of polyhedral spaces. A compact irreducible polyhedral curve has tropical algebraic dimension one, while the tropicalization of an irreducible projective variety of dimension $n$ has tropical algebraic dimension $n$."
+    },
+    {
+     "id": "2612.11202",
+     "kind": "new",
+     "title": "Surface sheaves on Calabi-Yau threefolds III. Behrend weights on singular sections and the period identity",
+     "authors": "Artan Sheshmani",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 7,
+     "tags": [
+      "donaldson-thomas",
+      "calabi-yau",
+      "moduli space"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Gaiotto, Strominger and Yin predicted that the generating series $h^{\\mathrm{DT}}_1$ of Donaldson-Thomas invariants of sheaves supported on hyperplane sections of the quintic threefold is an explicit vector-valued modular form $Z^{\\mathrm{GSY}}$. By Parts I and II of this series, $h^{\\mathrm{DT}}_1$ is modular if and only if it equals $Z^{\\mathrm{GSY}}$."
+    },
+    {
+     "id": "2612.10067",
+     "kind": "new",
+     "title": "Positivity of Hodge bundles and rigidity of modular morphisms in positive characteristic",
+     "authors": "Haochen Cheng",
+     "categories": [
+      "math.AG",
+      "math.NT"
+     ],
+     "score": 6,
+     "tags": [
+      "hodge bundle",
+      "moduli space"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Let $\\varphi:C\\rightarrow \\mathcal{A}_{g,n}$ be a quasi-finite morphism from a smooth connected curve in characteristic $p>0$ to the moduli space of principally polarized abelian varieties with level-$n$ structure, where $n\\geqslant 3$ and $p\\nmid n$. We study both local and infinitesimal deformations of the moduli morphism $\\varphi$, as well as the positivity of the induced Hodge bundle."
+    },
+    {
+     "id": "2612.09782",
+     "kind": "new",
+     "title": "Genus localization and geometric rigidity of pseudoholomorphic curves",
+     "authors": "Zhe Zhang",
+     "categories": [
+      "math.SG"
+     ],
+     "score": 5,
+     "tags": [
+      "bps invariant",
+      "moduli space",
+      "calabi-yau"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We establish two-sided homological bounds for the genus of closed connected simple pseudoholomorphic curves in compact almost K\\\"ahler manifolds. The upper bound is obtained from a relative almost holomorphic estimate for the secant displacement, while the lower bound arises from the curvature of the tautological dual line bundle over the projectivized tangent bundle."
+    },
+    {
+     "id": "2612.09808",
+     "kind": "new",
+     "title": "The conifold gap from the x-y swap: local recursion, the formal quintic, and toric mirrors",
+     "authors": "Juping Chen, Linji Chen, Bohan Fang, Zhengyu Zong",
+     "categories": [
+      "math.AG",
+      "math-ph",
+      "math.MP"
+     ],
+     "score": 5,
+     "tags": [
+      "givental",
+      "toric"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "A conifold gap fixes the entire polar part of a higher-genus free energy in the vanishing period. We derive a local gap theorem for topological recursion from a selection rule for polynomial moments of a rational reference curve. In the relative graph expansion, each nonzero moment on the degenerating block requires a minimum weight, while the order of a deformation bounds the weight it can supply."
+    },
+    {
+     "id": "2612.11191",
+     "kind": "new",
+     "title": "Semi-admissible toric resolution of Newton non-degenerate surface singularities",
+     "authors": "Christophe Eyral, Mutsuo Oka, \\\"Oznur Turhan",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 4,
+     "tags": [
+      "toric",
+      "blow-ups"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Toric resolutions of Newton non-degenerate functions and surfaces with isolated singularities based on subdivisions of the dual Newton diagram (known as \"admissible\" subdivisions) typically produce non-compact exceptional divisors in the non-convenient case, thereby introducing unnecessary blow-ups in the resolution of the surface singularity."
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "total": 161,
    "papers": [

@@ -1,6 +1,67 @@
 {
  "days": [
   {
+   "date": "2026-12-09",
+   "total": 176,
+   "papers": [
+    {
+     "id": "2612.13084",
+     "kind": "cross",
+     "title": "On the SYZ Mirror of a Compact Calabi-Yau Threefold",
+     "authors": "Mohamed Elmi",
+     "categories": [
+      "math.DG",
+      "hep-th",
+      "math.AG",
+      "math.SG"
+     ],
+     "score": 14,
+     "tags": [
+      "mirror of",
+      "syz",
+      "calabi-yau"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We study the mirror of a generic intersection of four quadrics in $\\mathbb{CP}^7$. This is a compact Calabi-Yau threefold. It can be constructed from a fibred product of elliptic surfaces $\\mathcal{E}\\times_{\\mathbb{CP}^1}\\widetilde{\\mathcal{E}}$ via a $(\\mathbb{Z}/2\\mathbb{Z})^3$ quotient and a birational map."
+    },
+    {
+     "id": "2612.13018",
+     "kind": "new",
+     "title": "Fan symmetries and exceptional collections on toric Fano varieties",
+     "authors": "Bernd Johannes Wuebben",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 8,
+     "tags": [
+      "quantum cohomology",
+      "toric",
+      "fano"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Every smooth projective complex toric Fano variety $X$ admits a full exceptional collection in $D^b\\mathrm{Coh}(X)$ permuted by the automorphism group of its fan. Each object admits a linearization under its stabilizer, answering the question of Castravet and Tevelev for actions induced by fan automorphisms on $X$."
+    },
+    {
+     "id": "2612.12123",
+     "kind": "new",
+     "title": "K3 surfaces of BHK type with purely nonsymplectic automorphisms",
+     "authors": "Kyle Markham, Joseph E. Marrow, Nathan Priddis",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 4,
+     "tags": [
+      "mirror symmetry"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "In a recent article, Brandhorst classified the K3 surfaces that are uniquely determined by a purely non-symplectic automorphism, namely those admitting a purely non-symplectic automorphism of order $n$ whose transcendental lattice has rank $\\varphi(n)$."
+    }
+   ]
+  },
+  {
    "date": "2026-12-08",
    "total": 311,
    "papers": [

@@ -1,6 +1,87 @@
 {
  "days": [
   {
+   "date": "2026-12-10",
+   "total": 161,
+   "papers": [
+    {
+     "id": "2612.15374",
+     "kind": "new",
+     "title": "Quantum cohomology of quiver Schubert varieties",
+     "authors": "Linda Chen, Elana Kalashnikov",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 13,
+     "tags": [
+      "quantum cohomology"
+     ],
+     "people": [
+      "Elana Kalashnikov"
+     ],
+     "notes": [
+      "Elana Kalashnikov is a student of Coates"
+     ],
+     "snippet": "We establish a Borel-type presentation of the equivariant quantum cohomology ring of quiver Schubert varieties, a family of smooth Schubert varieties in partial flag varieties that can be realized as quiver flag varieties. We introduce equivariant quantum elementary polynomials for these varieties and show that they give the relations."
+    },
+    {
+     "id": "2612.15246",
+     "kind": "new",
+     "title": "An Open-string Quantum Lefschetz Formula: monotone case",
+     "authors": "Lu\\'is Diogo, Dmitry Tonkonog, Renato Vianna, Weiwei Wu",
+     "categories": [
+      "math.SG",
+      "math.AG"
+     ],
+     "score": 11,
+     "tags": [
+      "gromov-witten",
+      "quantum period",
+      "relative gromov"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We prove an open-string quantum Lefschetz formula for Biran lifts of monotone Lagrangians in hypersurfaces of monotone symplectic manifolds. The formula computes the superpotential of the lift in terms of the superpotential of the original Lagrangian and a correction term given by relative Gromov--Witten invariants. The correction vanishes when the minimal Chern number of the hypersurface is greater than one."
+    },
+    {
+     "id": "2612.14163",
+     "kind": "new",
+     "title": "The moduli space of admissible $A_r$-stable curves",
+     "authors": "Davide Gori, Ludvig Modin, Michele Pernice",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 10,
+     "tags": [
+      "stable curves",
+      "moduli space of smooth pointed curves",
+      "moduli space"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "In this paper we construct new modular compactifications of the moduli space of smooth pointed curves. These arise as proper good moduli spaces of the stacks of admissible \\(A_r\\)-stable curves we introduced in a previous paper."
+    },
+    {
+     "id": "2612.13900",
+     "kind": "new",
+     "title": "Tropical Enriques Surfaces and Enriques T-Surfaces",
+     "authors": "Enzo Pasquereau",
+     "categories": [
+      "math.AG",
+      "math.CO"
+     ],
+     "score": 6,
+     "tags": [
+      "tropicalization",
+      "tropical"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "This article is devoted to the study of the tropicalization of Enriques surfaces and their combinatorial patchworking. We construct Enriques T-surfaces that do not satisfy the Renaudineau-Shaw bounds on the individual Betti numbers. This feature is related to the presence of torsion in the integral tropical homology groups of tropical Enriques surfaces."
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "total": 176,
    "papers": [

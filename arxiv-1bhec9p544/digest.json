@@ -1,6 +1,84 @@
 {
  "days": [
   {
+   "date": "2026-12-11",
+   "total": 188,
+   "papers": [
+    {
+     "id": "2612.16486",
+     "kind": "new",
+     "title": "Rationality and Galois symmetries in Open-closed Gromov-Witten-Floer theories",
+     "authors": "Kenji Fukaya",
+     "categories": [
+      "math.SG",
+      "math.AG",
+      "math.DG"
+     ],
+     "score": 13,
+     "tags": [
+      "gromov-witten",
+      "mirror symmetry",
+      "toric"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "In this paper we study the $\\mathbb{Q}$-structure of the Fukaya category of a compact symplectic manifold constructed by Lagrangian Floer theory."
+    },
+    {
+     "id": "2612.15810",
+     "kind": "new",
+     "title": "A $(-2)$-shifted symplectic structure for the $PU(r)$ monopole equations",
+     "authors": "Martijn Kool, Jan Manschot, Richard P. Thomas",
+     "categories": [
+      "math.AG",
+      "math.DG"
+     ],
+     "score": 5,
+     "tags": [
+      "enumerative",
+      "moduli space"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We define a new enumerative sheaf theory on algebraic surfaces using nonabelian Seiberg-Witten equations and $(-2)$-shifted symplectic structures. The compact moduli space admits a $\\mathbb C^*$ action with two fixed loci: the instanton locus (the moduli space of stable sheaves) and the monopole locus parametrising lower rank objects."
+    },
+    {
+     "id": "2612.17021",
+     "kind": "new",
+     "title": "Eisenstein sheaves, Hall categories, and Canonical bases",
+     "authors": "Jiangfan Yuan",
+     "categories": [
+      "math.AG",
+      "math.RT"
+     ],
+     "score": 4,
+     "tags": [
+      "donaldson-thomas"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "For a smooth projective curve X, we study the stacks of coherent sheaves on X, automorphic forms induced by Eisenstein series, and quantum algebraic structures that are encoded by Hall products. We give a construction of Hall categories of curves, and construct a categorification of spherical Hall algebras of curves."
+    },
+    {
+     "id": "2612.17279",
+     "kind": "new",
+     "title": "Nonvarying and varying strata of Abelian differentials",
+     "authors": "Dawei Chen",
+     "categories": [
+      "math.AG",
+      "math.GT"
+     ],
+     "score": 4,
+     "tags": [
+      "tautological class"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "A stratum of Abelian differentials is nonvarying if all Teichm\\\"uller curves in it have the same area Siegel--Veech constant. This nonvarying phenomenon holds for a number of strata in low genus and for hyperelliptic strata in arbitrary genus. Here we complete the classification by showing that for $g\\ge6$ every nonhyperelliptic stratum is varying."
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "total": 161,
    "papers": [

@@ -1,6 +1,48 @@
 {
  "days": [
   {
+   "date": "2026-12-14",
+   "total": 151,
+   "papers": [
+    {
+     "id": "2612.18924",
+     "kind": "new",
+     "title": "Exotic affine varieties and SYZ mirror symmetry",
+     "authors": "Denis Auroux, Shaoyun Bai, Daniel Pomerleano",
+     "categories": [
+      "math.SG",
+      "math.AG"
+     ],
+     "score": 13,
+     "tags": [
+      "mirror symmetry",
+      "syz"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We show that the suspension of the tom Dieck--Petrie surface is an exotic $\\mathbb{C}^4$, answering a question of Kaliman and Zaidenberg. The method of proof is inspired by SYZ mirror symmetry."
+    },
+    {
+     "id": "2612.18009",
+     "kind": "new",
+     "title": "Griffiths' defect relation for tropical and exponential-sum-type maps of any source dimension",
+     "authors": "Tingbin Cao",
+     "categories": [
+      "math.AG",
+      "math.CV"
+     ],
+     "score": 4,
+     "tags": [
+      "tropical",
+      "normal crossings"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Griffiths' conjecture asks whether the defect bound $\\sum_j\\delta_f(D_j)\\leq (n+1)/d$ of Carlson and Griffiths, proved for equidimensional maps and for smooth hypersurfaces in normal crossings, survives when the source is of smaller dimension than the target."
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "total": 188,
    "papers": [

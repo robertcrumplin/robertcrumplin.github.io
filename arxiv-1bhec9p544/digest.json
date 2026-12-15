@@ -1,6 +1,336 @@
 {
  "days": [
   {
+   "date": "2026-12-15",
+   "total": 406,
+   "papers": [
+    {
+     "id": "2612.22717",
+     "kind": "new",
+     "title": "Tropically counting planar elliptic curves with fixed skeleton",
+     "authors": "Alessio Cela, Erin Dawson, Hannah Markwig",
+     "categories": [
+      "math.AG",
+      "math.CO"
+     ],
+     "score": 20,
+     "tags": [
+      "enumerative",
+      "stable maps",
+      "tropical count",
+      "tropical",
+      "moduli space"
+     ],
+     "people": [
+      "Alessio Cela"
+     ],
+     "notes": [
+      "Alessio Cela is a student of Pandharipande"
+     ],
+     "snippet": "Building on the Cela-Koyama correspondence theorem, we establish a correspondence between algebraic and tropical counts of genus-one maps to toric varieties of any dimension, with the source curve fixed together with any chosen subset of its markings."
+    },
+    {
+     "id": "2612.20337",
+     "kind": "new",
+     "title": "Explicit virtual fundamental classes on KSBA moduli spaces of stable surfaces",
+     "authors": "Yunfeng Jiang, Hsian-Hua Tseng",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 13,
+     "tags": [
+      "virtual fundamental class",
+      "moduli space"
+     ],
+     "people": [
+      "Hsian-Hua Tseng"
+     ],
+     "notes": [],
+     "snippet": "We compute several examples of virtual fundamental classes on specific KSBA moduli spaces over $\\CC$. The calculation provides strong evidence for the construction of virtual fundamental classes using moduli stack of lci covers in \\cite{J1}."
+    },
+    {
+     "id": "2612.19970",
+     "kind": "new",
+     "title": "Two-Point Gromov--Witten Nonvanishing on Rationally Connected Threefolds",
+     "authors": "Jingcao Wu, Chunhuizi Zhou",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 17,
+     "tags": [
+      "gromov-witten",
+      "enumerative",
+      "quantum cohomology",
+      "blowup",
+      "genus-zero"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We prove that every smooth complex projective rationally connected threefold admits a nonzero genus-zero Gromov--Witten invariant with two point insertions and only even primary insertions. The argument shows that the vanishing of all such invariants forces the existence of a constant totally isotropic ideal in big quantum cohomology."
+    },
+    {
+     "id": "2612.21474",
+     "kind": "new",
+     "title": "Gromov-Witten Theory of the Banana Manifold in Base Degree One",
+     "authors": "Stephen Pietromonaco",
+     "categories": [
+      "math.AG",
+      "math.SG"
+     ],
+     "score": 12,
+     "tags": [
+      "gromov-witten",
+      "calabi-yau",
+      "toric",
+      "genus zero"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We study the Gromov-Witten theory of the banana Calabi-Yau threefold graded by degree over the base of the Abelian surface fibration $\\pi : X_{\\text{Ban}} \\to \\mathbb{P}^{1}$."
+    },
+    {
+     "id": "2612.19457",
+     "kind": "new",
+     "title": "The complete Gromov-Witten partition function of $S^6$",
+     "authors": "Jim Bryan, Felix Thimm",
+     "categories": [
+      "math.AG",
+      "hep-th",
+      "math.CV"
+     ],
+     "score": 11,
+     "tags": [
+      "gromov-witten",
+      "theta functions",
+      "genus g"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Let $Y=Y(u,a_{1},a_{2})$ be the Claude-Alp\\\"oge-Engel complex threefold which is diffeomorphic to $S^{6}$, the six-sphere. We show that the genus $g$ Gromov-Witten invariants of $Y$ are well defined as pairings against natural elements defined by $Y$ in the Pardon algebra of enumeration problems."
+    },
+    {
+     "id": "2612.20976",
+     "kind": "new",
+     "title": "The geometric P=W conjecture for reductive groups",
+     "authors": "Pengfei Huang, Tao Su",
+     "categories": [
+      "math.AG",
+      "math.AT",
+      "math.RT",
+      "math.SG"
+     ],
+     "score": 11,
+     "tags": [
+      "punctured curve",
+      "log calabi-yau",
+      "moduli space",
+      "calabi-yau"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "The nonabelian Hodge correspondence identifies a moduli space of Higgs bundles with a character variety. The geometric $P=W$ conjecture asks how the character variety remembers the Hitchin map at infinity. We prove a corrected form of the conjecture for connected complex reductive groups on compact connected Riemann surfaces, with or without punctures."
+    },
+    {
+     "id": "2612.20506",
+     "kind": "new",
+     "title": "Generalized $F$-divided sheaves on root stacks",
+     "authors": "Lei Zhang",
+     "categories": [
+      "math.AG",
+      "math.NT"
+     ],
+     "score": 10,
+     "tags": [
+      "root stacks",
+      "normal crossings"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Let $D$ be a normal crossings divisor on a proper normal geometrically connected scheme $X$ over a perfect field $k$ of characteristic $p>0$. We characterize Borne's tame fundamental gerbe of $X$ in terms of the essentially finite generalized $F$-divided sheaves on $X\\setminus D$ that extend to a finite root stack of $(X,D)$."
+    },
+    {
+     "id": "2612.22837",
+     "kind": "new",
+     "title": "An AI-generated proof of Virasoro conjecture for Gromov-Witten invariants",
+     "authors": "Xiaobo Liu, Chongyu Wang",
+     "categories": [
+      "math.AG",
+      "math-ph",
+      "math.MP"
+     ],
+     "score": 9,
+     "tags": [
+      "gromov-witten"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We present a proof of the Virasoro conjecture for Gromov-Witten invariants of smooth projective varieties in all genera. This proof was suggested by ChatGPT."
+    },
+    {
+     "id": "2612.22357",
+     "kind": "new",
+     "title": "Locally finite and Lipschitz simplicial volumes of moduli spaces of curves",
+     "authors": "Xiaojun Lai, Xueyuan Wan",
+     "categories": [
+      "math.GT"
+     ],
+     "score": 8,
+     "tags": [
+      "moduli spaces of curves",
+      "moduli space"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We study the locally finite and Lipschitz simplicial volumes of the moduli spaces of curves. We obtain \\mbox{\\(12\\le\\|\\M_{0,5}\\|_{\\lfv}<\\infty\\)}, settling the two cases \\((0,5)\\) and \\((1,2)\\) left open by Ji. The Lipschitz orbifold simplicial volume is positive and finite for the Teichm\\\"uller metric in every stable type. On \\(\\M_{0,6}\\) it vanishes for another complete metric of finite volume."
+    },
+    {
+     "id": "2612.19327",
+     "kind": "new",
+     "title": "Zariski descent via A-infinity-modules, with a view toward homological mirror symmetry",
+     "authors": "Yuan Gao, Umut Varolgunes",
+     "categories": [
+      "math.AG",
+      "math.SG"
+     ],
+     "score": 7,
+     "tags": [
+      "mirror symmetry"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We formulate Zariski descent for complexes of sheaves on a scheme over a field in terms of $A_\\infty$-modules. For a Zariski open cover with affine finite intersections, we show that the derived $\\infty$-category of complexes with quasi-coherent cohomology is the limit of the $\\infty$-categories of $A_\\infty$-modules over the coordinate rings of the intersections, taken along extension of scalars."
+    },
+    {
+     "id": "2612.20750",
+     "kind": "new",
+     "title": "Cluster Structures on Cox Rings of Finite Mukai Blow-ups",
+     "authors": "Jiarui Fei, Zheng Hua",
+     "categories": [
+      "math.AG",
+      "math.AC",
+      "math.CO",
+      "math.RT"
+     ],
+     "score": 7,
+     "tags": [
+      "cluster algebra",
+      "blow-ups",
+      "theta functions",
+      "genus-one"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Let $X$ be the blow-up of $(\\mathbb{P}^{c-1})^{a-1}$ at $b+c$ general points, with $\\dim X\\ge2$ and $1/a+1/b+1/c>1$. We construct a cluster structure for which the upper bound at every seed equals $Cox(X)$, with frozen variables uninverted. The Cox ring is the normalization of the ordinary cluster algebra. Up to interchanging $a$ and $c$, the inclusion is strict in six cases, each of finite codimension."
+    },
+    {
+     "id": "2612.20779",
+     "kind": "new",
+     "title": "B\\'ezout inequalities and projection formulas for analytic and tropical currents",
+     "authors": "Farhad Babaee, Tien Cuong Dinh, Daniel Green-Tripp",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 6,
+     "tags": [
+      "tropical cycle",
+      "tropical"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We prove a uniform B\\'ezout inequality on compact K\\\"ahler manifolds, bounding multiplicity-weighted intersection volumes, including excess-dimensional components. This bounds isolated fixed points of meromorphic correspondences on analytic subsets."
+    },
+    {
+     "id": "2612.22687",
+     "kind": "new",
+     "title": "Hirzebruch classes and $L$-classes of mixed Hodge modules",
+     "authors": "Sheng Tan",
+     "categories": [
+      "math.AG",
+      "math.AT"
+     ],
+     "score": 6,
+     "tags": [
+      "root stacks",
+      "normal crossing"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Let $X$ be a proper complex algebraic variety. We prove the identity $\\operatorname{MHT}_{1,*}=L_*\\circ\\operatorname{Pol}$ on the Grothendieck group of mixed Hodge modules on $X$, where $\\operatorname{MHT}_{1,*}$ denotes the normalized Hirzebruch transformation at $y=1$ and $\\operatorname{Pol}$ the signed real polarization homomorphism."
+    },
+    {
+     "id": "2612.21638",
+     "kind": "new",
+     "title": "Arcs, varieties of complexes, and the learning coefficient of reduced-rank regression",
+     "authors": "Zachary Treisman",
+     "categories": [
+      "math.AG",
+      "math.ST",
+      "stat.TH"
+     ],
+     "score": 5,
+     "tags": [
+      "contact order",
+      "blow-ups"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "The learning coefficient $\\lambda$ of reduced-rank regression was computed by Aoyagi and Watanabe through an explicit sequence of blow-ups; their answer has four cases, one of which depends on a parity condition. We give a different proof, by counting arcs."
+    },
+    {
+     "id": "2612.22329",
+     "kind": "new",
+     "title": "K-moduli for linear systems on Fano varieties",
+     "authors": "Hamid Abban, Masafumi Hattori",
+     "categories": [
+      "math.AG",
+      "math.DG"
+     ],
+     "score": 5,
+     "tags": [
+      "fano",
+      "wall crossing",
+      "moduli space"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "This article develops a K-moduli theory for log Fano pairs equipped with weighted linear systems. To do this, we first introduce a mixed $\\delta$-invariant which yields a K-stability theory for linear systems. After characterizing K-(semi)stability by basis-type divisors, we construct a projective K-moduli space for log Fano pairs with weighted linear systems."
+    },
+    {
+     "id": "2612.20051",
+     "kind": "new",
+     "title": "Extension-Weight Covering Quivers and Toric Wildness of Rational Normal Scrolls",
+     "authors": "Yeonjae Hong, Sukmoon Huh",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 4,
+     "tags": [
+      "toric",
+      "blow-up"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We determine the toric representation type of polarized smooth rational normal scrolls. Our principal tool is an extension-weight covering quiver associated with an orthogonal pair of toric aCM bundles. Suitable finite connected subquivers produce wild hereditary subcategories and Schur families of unbounded dimension."
+    },
+    {
+     "id": "2612.20245",
+     "kind": "new",
+     "title": "Quantum Kirwan and Shift Operators",
+     "authors": "Eduardo Gonz\\'alez",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 4,
+     "tags": [
+      "quantum cohomology"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "The quantum Kirwan map relates the equivariant quantum cohomology of a smooth projective variety to the quantum cohomology of its GIT quotient. We prove that its linearisation turns the shift operator of a central cocharacter of the gauge group into multiplication by a Novikov monomial and intertwines, up to such a monomial, the shift operators of a commuting torus action on the variety and on its quotient."
+    }
+   ]
+  },
+  {
    "date": "2026-12-14",
    "total": 151,
    "papers": [

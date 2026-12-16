@@ -1,6 +1,215 @@
 {
  "days": [
   {
+   "date": "2026-12-16",
+   "total": 253,
+   "papers": [
+    {
+     "id": "2612.24910",
+     "kind": "new",
+     "title": "Virasoro constraints in orbifold Gromov--Witten theory",
+     "authors": "Hsian-Hua Tseng",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 29,
+     "tags": [
+      "gromov-witten",
+      "orbifold gromov",
+      "stable map",
+      "deligne-mumford",
+      "moduli space"
+     ],
+     "people": [
+      "Hsian-Hua Tseng"
+     ],
+     "notes": [],
+     "snippet": "We propose a proof of the Virasoro constraints for a smooth proper Deligne--Mumford stack with projective coarse moduli space. Moving a nonstacky marking on the source of a stable map gives a section of a twisted tangent complex. Its residues on tails and bridges give the changes of insertions and the nodal invariants, respectively."
+    },
+    {
+     "id": "2612.24495",
+     "kind": "new",
+     "title": "A characterization of Teichm\\\"uller totally geodesic subvarieties and finiteness of Weil-Petersson totally geodesic subvarieties in $\\mathcal M_{g,n}$",
+     "authors": "Tianzhi Hu, Yi Li, Runze Zhang, Kang Zuo",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 11,
+     "tags": [
+      "m_g,n",
+      "logarithmic cotangent"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "For every pair $(g,n)$ with $2g-2+n>0$, we characterize Teichm\\\"uller totally geodesic algebraic subvarieties of $\\mathcal M_{g,n}$ by the existence of a holomorphic splitting of the logarithmic cotangent Kodaira-Spencer map after passing to a finite cover. We further prove that every closed Weil-Petersson totally geodesic subvariety is Teichm\\\"uller totally geodesic."
+    },
+    {
+     "id": "2612.23426",
+     "kind": "new",
+     "title": "Picard-Fuchs Ideals from Mirror Symmetry: An Algorithm for Multiparameter Calabi-Yau Threefolds",
+     "authors": "S\\\"oren Kotlewski, Michael Stepniczka",
+     "categories": [
+      "hep-th",
+      "math-ph",
+      "math.AG",
+      "math.MP"
+     ],
+     "score": 10,
+     "tags": [
+      "mirror symmetry",
+      "calabi-yau",
+      "moduli space",
+      "toric"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "The Picard-Fuchs ideal is central to the study of Calabi-Yau manifolds, as its solutions are the periods, which govern the geometry of the complex structure moduli space. In type IIB string compactifications on Calabi-Yau threefolds, the periods determine the dynamics of the vector multiplets of the four-dimensional $\\mathcal{N}=2$ effective supergravity theory."
+    },
+    {
+     "id": "2612.24173",
+     "kind": "new",
+     "title": "Equivariant $K$-Theoretic Gromov-Witten Positivity for Complete Flags",
+     "authors": "Likai Yang",
+     "categories": [
+      "math.AG",
+      "math.KT"
+     ],
+     "score": 10,
+     "tags": [
+      "gromov-witten",
+      "deligne-mumford"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Let $X = G/B$ be a complex complete flag variety and $T \\subset B$ a maximal torus in a Borel subgroup. We prove Kumar's positivity conjecture for the Schubert structure constants of the product on $QK_T(X)$."
+    },
+    {
+     "id": "2612.23228",
+     "kind": "new",
+     "title": "Tautological ring of the strata of differentials in genus one",
+     "authors": "Prabhat Devkota",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 9,
+     "tags": [
+      "tautological ring",
+      "genus one"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "In this paper, we prove that the tautological ring of the (compactified) stratum of abelian differentials in genus one surjects (via the cycle class morphism) onto the subring of the cohomology ring consisting of the Hodge classes (i.e. the cohomology classes of the Hodge type (p, p)). The subring of Hodge classes is thus spanned by the classes of the components of the boundary strata."
+    },
+    {
+     "id": "2612.24043",
+     "kind": "cross",
+     "title": "Kontsevich-type Matrix models for Gromov--Witten invariants of $\\mathbb{P}^1$-orbifolds",
+     "authors": "Alexander Alexandrov, Zhengfei Huang, Di Yang",
+     "categories": [
+      "math-ph",
+      "hep-th",
+      "math.AG",
+      "math.MP",
+      "nlin.SI"
+     ],
+     "score": 8,
+     "tags": [
+      "gromov-witten"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Based on the matrix-resolvent method for the bigraded Toda hierarchy and KP integrability, we construct Kontsevich-type matrix models for Gromov--Witten invariants of certain $\\mathbb{P}^1$-orbifolds."
+    },
+    {
+     "id": "2612.24613",
+     "kind": "new",
+     "title": "A wide class of new examples where the monodromy-weight conjecture holds",
+     "authors": "Yukiyoshi Nakkajima",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 7,
+     "tags": [
+      "log structure",
+      "toric",
+      "blow-ups"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We prove both the $\\ell$-adic ($\\ell \\neq p$) and $p$-adic (Hyodo--Kato) monodromy-weight conjectures in mixed characteristic for a wide class of proper smooth projective varieties that admit a strictly semistable degeneration whose special fiber lifts to characteristic zero while preserving its irreducible components and normal-crossing log structure."
+    },
+    {
+     "id": "2612.25064",
+     "kind": "new",
+     "title": "Uniform indices and effective Iitaka fibrations",
+     "authors": "Zhengyu Hu, Kefeng Liu, Yang Shen",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 6,
+     "tags": [
+      "log calabi-yau",
+      "calabi-yau"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "For a complex projective canonical variety $Y$ with $K_Y\\sim0$, we bound in terms of $\\dim Y$ the rank of the rational Hodge substructure generated by the top form on a smooth projective resolution. The induction does not use uniform Iitaka degrees in lower dimensions. Let $f:(X,B)\\to Z$ be a contraction whose geometric generic pair is effective log canonical (lc)."
+    },
+    {
+     "id": "2612.24020",
+     "kind": "new",
+     "title": "Analysis of Diagonal Anomaly and Heuristic Construction of Genus $2$ Degree $1$ Virtual Structure Constants of Projective Hypersurfaces",
+     "authors": "Masao Jinzenji, Ken Kuwata",
+     "categories": [
+      "math.AG",
+      "hep-th"
+     ],
+     "score": 5,
+     "tags": [
+      "gromov-witten"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "In this paper, we explain the background idea of how to find the elliptic virtual structure constants in the degree $1$ case. Then we test whether this idea is applicable to the construction of $g=2, d=1$ virtual structure constants of projective hypersurfaces."
+    },
+    {
+     "id": "2612.23562",
+     "kind": "new",
+     "title": "Unicuspidal curves and cluster exchange graphs",
+     "authors": "Dusa McDuff, Kyler Siegel",
+     "categories": [
+      "math.SG",
+      "math.AG",
+      "math.CO"
+     ],
+     "score": 4,
+     "tags": [
+      "cluster algebra",
+      "del pezzo"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Sesquicurves are a class of singular rational curves which conjecturally fully determine the stabilized ellipsoid embedding function of any closed symplectic four- manifold. In this paper we consider the important special subclass of unicurves, and we show that they are naturally classified via cluster algebras."
+    },
+    {
+     "id": "2612.24986",
+     "kind": "new",
+     "title": "A Stronger Inequality Implying Durfee's Conjecture",
+     "authors": "Siyuan Fu, Huaiqing Zuo",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 4,
+     "tags": [
+      "contact orders"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Let $X\\subset(\\mathbb{C}^N,0)$ be an isolated hypersurface singularity of multiplicity $m\\ge 2$, with $N\\ge 3$. Let $\\mu$ denote its Milnor number and $p_g$ its geometric genus. We propose a proof of the sharp inequality $$ \\mu-N!p_g\\ge (m-1)^N-N!\\binom{m}{N}. $$ Equality holds precisely when the projectivized tangent cone of $X$ is smooth."
+    }
+   ]
+  },
+  {
    "date": "2026-12-15",
    "total": 406,
    "papers": [

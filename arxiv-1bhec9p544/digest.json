@@ -1,6 +1,219 @@
 {
  "days": [
   {
+   "date": "2026-12-17",
+   "total": 215,
+   "papers": [
+    {
+     "id": "2612.26845",
+     "kind": "new",
+     "title": "Bivariant Chow groups of algebraic stacks",
+     "authors": "Alessio Cela, Aitor Iribar L\\'opez",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 12,
+     "tags": [
+      "perfect obstruction theor",
+      "stable curves",
+      "moduli stack"
+     ],
+     "people": [
+      "Alessio Cela"
+     ],
+     "notes": [
+      "Alessio Cela is a student of Pandharipande"
+     ],
+     "snippet": "We develop operational bivariant Chow theories for morphisms of algebraic stacks locally of finite type over a field, under the assumption that the relative diagonal has affine geometric fibres. Using Kresch's Chow groups, we construct the basic bivariant operations, orientations associated with relative perfect obstruction theories, and Poincar\\'e duality for smooth targets stratified by global quotients."
+    },
+    {
+     "id": "2612.26317",
+     "kind": "new",
+     "title": "Irreducible log Calabi-Yau pairs",
+     "authors": "Henri Guenancia",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 16,
+     "tags": [
+      "log calabi-yau",
+      "logarithmic tangent",
+      "calabi-yau",
+      "fano"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "In this article, we are interested in log Calabi-Yau pairs $(X,D)$ with reduced boundary divisor $D$. We introduce a notion of irreducible pair in analogy with the classical case when $D=0$. We then investigate various geometric properties of such pairs, e.g."
+    },
+    {
+     "id": "2612.27129",
+     "kind": "new",
+     "title": "Mirrors of $q$-Painlev\\'e surfaces and mock modularity",
+     "authors": "Yuma Mizuno",
+     "categories": [
+      "math.AG",
+      "math.CV",
+      "math.NT"
+     ],
+     "score": 16,
+     "tags": [
+      "mirrors of",
+      "gromov-witten",
+      "log gromov",
+      "genus-0"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We consider a $q$-Painlev\\'e surface (a rational surface $Y$ with a nef anticanonical nodal cycle $D$ satisfying $D^2=0$). We show that the genus-$0$ log Gromov--Witten generating series and the structure constants of the theta basis of the mirror algebra converge absolutely for every character $\\chi:\\operatorname{Pic}(Y)\\to\\mathbb{C}^\\times$ satisfying $0<|\\chi(D)|<1$."
+    },
+    {
+     "id": "2612.26722",
+     "kind": "new",
+     "title": "Lorentzian polynomials from tautological intersections on moduli spaces of curves",
+     "authors": "Baran Hashemi",
+     "categories": [
+      "math.AG",
+      "math.CO"
+     ],
+     "score": 14,
+     "tags": [
+      "moduli spaces of curves",
+      "m_g,n",
+      "lambda_g",
+      "moduli space"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We prove that the exponential generating polynomials for mixed intersections of $\\psi$-, $\\kappa$- and $\\lambda$-classes on $\\overline{\\mathcal{M}}_{g,n}$ are Lorentzian. Transferring degree one unit at a time between any two classes gives a log-concave sequence of intersection numbers, which we call a Tautological seesaw."
+    },
+    {
+     "id": "2612.26965",
+     "kind": "new",
+     "title": "Supports for Moduli Spaces of Curves of Genus 1",
+     "authors": "Shend Zhjeqi",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 11,
+     "tags": [
+      "moduli spaces of curves",
+      "moduli space",
+      "genus 1"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Let $f_{m,n}: \\overline{\\mathcal M}_{1,m}\\rightarrow \\overline{\\mathcal M}_{1,n}$ be the morphism forgetting the last $m-n$ markings, where $n\\geq1$. We determine exactly which stable-graph strata occur as strict supports in the decomposition theorem for the pushforward of the shifted constant Hodge module $f_{m,n,+}\\mathbb{Q}_{\\overline{\\mathcal M}_{1,m}}[m]$."
+    },
+    {
+     "id": "2612.25555",
+     "kind": "new",
+     "title": "Homological mirror symmetry for the Cox category",
+     "authors": "Andrew Hanlon, Jeff Hicks, Jesse Huang",
+     "categories": [
+      "math.AG",
+      "math.SG"
+     ],
+     "score": 8,
+     "tags": [
+      "mirror symmetry",
+      "toric"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "The Cox category was recently introduced as a natural home for uniform homological algebra on toric varieties that share the same Cox ring. We prove the conjectural homological mirror symmetry equivalence that motivated the definition of the Cox category."
+    },
+    {
+     "id": "2612.25496",
+     "kind": "new",
+     "title": "A candidate for a new tautological relation on $\\overline{\\mathcal{M}}_{4,27}$ in Chow",
+     "authors": "Bochao Kong",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 7,
+     "tags": [
+      "tautological relation"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Let $\\mathsf{Q}$ be the relation in the cohomological tautological ring $\\mathsf{RH}^*(\\overline{\\mathcal{M}}_{2,14})$ constructed in arXiv:2611.17536, which lies outside the space of 3-spin relations and is expected to be nonzero in Chow. We glue $\\mathsf{Q}$ to the pullback of $\\mathsf{Q}$ to $\\overline{\\mathcal{M}}_{2,15}$ to obtain a class $\\mathsf{QQ}$ of codimension 19 on $\\overline{\\mathcal{M}}_{4,27}$."
+    },
+    {
+     "id": "2612.25799",
+     "kind": "new",
+     "title": "Functorial divisor rules and moduli of polarised varieties",
+     "authors": "Caucher Birkar",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 5,
+     "tags": [
+      "moduli space",
+      "calabi-yau",
+      "toric",
+      "fano"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We study the problem of canonically choosing effective divisors from the geometry of a polarised variety, with the aim of constructing moduli morphisms and compactifications. We introduce functorial divisor rules, which assign effective divisors compatibly with families, allowing us to transform certain classes of polarised varieties into stable minimal models."
+    },
+    {
+     "id": "2612.26956",
+     "kind": "new",
+     "title": "Hodge Modules, Decomposition Theorem, and Moduli of Curves",
+     "authors": "Shend Zhjeqi",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 5,
+     "tags": [
+      "stable curves",
+      "moduli stack",
+      "genus zero"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We consider the decomposition theorem, at the level of Hodge modules, for forgetful morphisms between moduli stacks of marked stable curves. We use a version of the decomposition theorem for stacks established recently by Davison, which follows from work of Achar and Bernstein--Lunts on equivariant Hodge modules."
+    },
+    {
+     "id": "2612.25990",
+     "kind": "new",
+     "title": "GW-ideals, symplectic blowups and rational connectedness",
+     "authors": "Bohui Chen, Cheng-Yong Du, Fengyu Jiang",
+     "categories": [
+      "math.SG",
+      "math.AG"
+     ],
+     "score": 4,
+     "tags": [
+      "blowups",
+      "genus-zero"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "In this paper, we introduce the concept of GW-ideals for a connected closed symplectic manifold $(M,\\omega)$ and use the minimal GW-ideal $I_M$ to characterize symplectic rational connectedness ($\\rm{SRC}$) of $M$, i.e., $\\rm{SRC}(M)\\Leftrightarrow I_M=H^*(M;\\mathbb Q)$. We prove that $M$ is $\\rm{SRC}$ if and only if a genus-zero primary tree invariant with two distinguished point insertions is nonzero."
+    },
+    {
+     "id": "2612.26560",
+     "kind": "new",
+     "title": "Kuznetsov's conjecture on jumping lines for $V_5$: sharp threshold and counterexamples",
+     "authors": "Qi Sun",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 4,
+     "tags": [
+      "moduli space",
+      "del pezzo",
+      "fano"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Kuznetsov conjectured that every rank-$2$ instanton bundle on a smooth Fano threefold of index $2$ and Picard number $1$ restricts trivially to a general line. We determine the exact validity threshold of this conjecture on the quintic del Pezzo threefold $V_5$."
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "total": 253,
    "papers": [

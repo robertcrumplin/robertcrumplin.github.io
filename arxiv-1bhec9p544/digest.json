@@ -1,6 +1,31 @@
 {
  "days": [
   {
+   "date": "2026-12-18",
+   "total": 207,
+   "papers": [
+    {
+     "id": "2612.28255",
+     "kind": "new",
+     "title": "Open higher genera of rational Hurwitz-Frobenius manifold I: construction",
+     "authors": "Alexey Basalaev, Danila Litvinov",
+     "categories": [
+      "math.AG",
+      "math-ph",
+      "math.MP"
+     ],
+     "score": 4,
+     "tags": [
+      "hurwitz space",
+      "genus zero"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "B. Dubrovin introduced a structure of Dubrovin-Frobenius manifold on the Hurwitz spaces. His construction associates to every Hurwitz space a solution to WDVV equation. For the rational Hurwitz spaces arXiv:2609.26948 constructed the \\textit{open extensions} giving solutions to \\textit{open WDVV equation}."
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "total": 215,
    "papers": [

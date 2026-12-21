@@ -1,6 +1,125 @@
 {
  "days": [
   {
+   "date": "2026-12-21",
+   "total": 202,
+   "papers": [
+    {
+     "id": "2612.30323",
+     "kind": "new",
+     "title": "On the limiting behavior of categorical enumerative invariants",
+     "authors": "Andrei Caldararu, Bohan Fang, Junwu Tu",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 17,
+     "tags": [
+      "enumerative",
+      "hodge bundle",
+      "calabi-yau",
+      "genus-one"
+     ],
+     "people": [
+      "Andrei Caldararu"
+     ],
+     "notes": [
+      "Andrei Caldararu is a student of Gross"
+     ],
+     "snippet": "We study B-model categorical enumerative invariants in one-parameter degenerations. On a projective strictly semistable model, suppose the volume form generates the relative dualizing line and the splitting extends on the logarithmic Hodge lattice. We prove that the invariants extend whenever all insertions lie in the logarithmic Hodge bundle."
+    },
+    {
+     "id": "2612.30912",
+     "kind": "new",
+     "title": "Homological mirror symmetry for theta divisors",
+     "authors": "Haniya Azam, Catherine Cannizzo, Heather Lee, Chiu-Chu Melissa Liu",
+     "categories": [
+      "math.SG",
+      "math.AG"
+     ],
+     "score": 9,
+     "tags": [
+      "mirror symmetry",
+      "calabi-yau",
+      "toric"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We prove a homological mirror symmetry result with the complex side being a theta divisor $\\Theta_\\tau$ in a principally polarized abelian variety $V_\\tau$ of complex dimension $g$. The symplectic side is a locally toric noncompact Calabi-Yau manifold of complex dimension $g+1$, together with a complex valued function on it that is a symplectic fibration away from a singular fiber."
+    },
+    {
+     "id": "2612.31261",
+     "kind": "new",
+     "title": "Mirrors of Reid's pagodas from five-brane webs with seven-branes",
+     "authors": "Andr\\'es Collinucci",
+     "categories": [
+      "hep-th",
+      "math.AG"
+     ],
+     "score": 8,
+     "tags": [
+      "mirrors of",
+      "calabi-yau",
+      "toric"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Webs of 5-branes that can terminate on 7-branes are Leung-Vafa dual to non-toric local Calabi-Yau threefolds. Through an alternative chain of dualities, we construct their corresponding mirrors. In this paper, we focus on Reid's Pagoda geometries, where, curiously, this chain of dualities executes a kind of reverse Hori-Vafa mirror map."
+    },
+    {
+     "id": "2612.29849",
+     "kind": "new",
+     "title": "Differential forms on $F$-singularities",
+     "authors": "Tatsuro Kawakami",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 6,
+     "tags": [
+      "logarithmic tangent",
+      "fano"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "In this paper, we establish optimal logarithmic extension theorems, valid uniformly in positive characteristic, for $F$-pure, strongly $F$-regular, $F$-injective, and $F$-rational singularities."
+    },
+    {
+     "id": "2612.29872",
+     "kind": "new",
+     "title": "On the classification of topological toric surfaces and almost complex structures",
+     "authors": "Amin Gholampour, Zengrui Han, Tristan H\\\"ubsch",
+     "categories": [
+      "math.AG",
+      "math.AT"
+     ],
+     "score": 6,
+     "tags": [
+      "mirror symmetry",
+      "toric"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Motivated by the transpolar construction in combinatorial mirror symmetry proposed by Berglund and H\\\"ubsch, we study several questions related to topological toric surfaces."
+    },
+    {
+     "id": "2612.31338",
+     "kind": "new",
+     "title": "The p-curvature of the quantum connection",
+     "authors": "Semon Rezchikov",
+     "categories": [
+      "math.SG"
+     ],
+     "score": 4,
+     "tags": [
+      "givental",
+      "moduli space"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We prove Lee's conjecture on the $p$-curvature of the small quantum connection in the setting of semipositive symplectic manifolds. The innovation is to give a new definition of the quantum differential equation in terms of an $S^1$-equivariant line bundle on the moduli space of holomorphic spheres, implementing an idea of Givental."
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "total": 207,
    "papers": [

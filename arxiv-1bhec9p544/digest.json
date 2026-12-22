@@ -1,6 +1,183 @@
 {
  "days": [
   {
+   "date": "2026-12-22",
+   "total": 417,
+   "papers": [
+    {
+     "id": "2612.33046",
+     "kind": "new",
+     "title": "Boomerangs, elliptic curves and del Pezzo surfaces",
+     "authors": "Pierrick Bousseau, Tom Bridgeland, Luca Giovenzana",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 10,
+     "tags": [
+      "del pezzo",
+      "moduli space"
+     ],
+     "people": [
+      "Pierrick Bousseau"
+     ],
+     "notes": [],
+     "snippet": "We study moduli spaces of coherent sheaves on an elliptic curve $C$ equipped with a pair of filtrations with semistable factors of ascending slope. They arise naturally as spaces of generalised monodromy data for $q$-difference connections. They also parameterise what we call boomerangs: filtrations of the zero object in $D^b\\mathrm{Coh}(C)$ with semistable factors of ascending phase."
+    },
+    {
+     "id": "2612.34303",
+     "kind": "new",
+     "title": "A nonvanishing zero-cycle on the $n$-fold product of a very general curve",
+     "authors": "Lycka Drakengren",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 10,
+     "tags": [
+      "tautological ring"
+     ],
+     "people": [
+      "Lycka Drakengren"
+     ],
+     "notes": [
+      "Lycka Drakengren is a student of Pandharipande"
+     ],
+     "snippet": "We exhibit a $0$-cycle in the tautological ring $R^*(C^n)$ for $n\\geq 2$ that vanishes under the cycle class map as well as under any projection map to $n-1$ factors, but is nonzero in $R^*(C^n)$ for a very general curve $C$ of genus at least $2n$. The proof of nonvanishing is based on a method used by Yin in the case $n=2$."
+    },
+    {
+     "id": "2612.35179",
+     "kind": "new",
+     "title": "Positivity in equivariant quantum $K$-theory of $G/P$",
+     "authors": "Anders S. Buch, Pierre-Emmanuel Chaput, Leonardo C. Mihalcea, Nicolas Perrin",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 12,
+     "tags": [
+      "quantum k-theory",
+      "gromov-witten",
+      "moduli space"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We prove a positivity result for the structure constants in products of Schubert classes in the torus-equivariant quantum $K$-theory of a generalized flag manifold $G/P$. The proof uses a variant of the Kawamata--Viehweg vanishing theorem applied to a divisor on a resolution of a Gromov-Witten subvariety of the Kontsevich moduli space."
+    },
+    {
+     "id": "2612.35375",
+     "kind": "new",
+     "title": "The all-genus LG/CY correspondence for Fermat hypersurfaces and diagonal quotients",
+     "authors": "Qian Chao, Huijun Fan",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 10,
+     "tags": [
+      "gromov-witten",
+      "m_g,n",
+      "calabi-yau",
+      "genus-zero"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We compare the Gromov--Witten and Fan--Jarvis--Ruan--Witten theories of weighted Fermat Calabi--Yau hypersurfaces for every diagonal symmetry group containing the grading element. The comparison includes primitive classes on twisted sectors. In mixed-spin-$P$ localization, two orbits meeting at a node of zero smoothing weight contribute a single two-point tensor."
+    },
+    {
+     "id": "2612.34709",
+     "kind": "cross",
+     "title": "The lens map for a point mass and quantum cohomology",
+     "authors": "Todor Milanov",
+     "categories": [
+      "math-ph",
+      "gr-qc",
+      "math.AG",
+      "math.MP"
+     ],
+     "score": 10,
+     "tags": [
+      "quantum cohomology",
+      "givental",
+      "landau-ginzburg"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "In wave optics, the amplification of a source lensed by a point mass is given by a Fresnel--Kirchhoff integral. We prove that this integral is a central charge in the $T$-equivariant quantum cohomology of $\\mathrm{Tot}\\,O_{\\mathbb{P}^1}(-1)$; in particular, it gives a flat section of the Dubrovin connection, and the complexified time delay function is its mirror potential in the sense of Givental (also known as …"
+    },
+    {
+     "id": "2612.31896",
+     "kind": "new",
+     "title": "Geometry from B-model categorical enumerative invariants",
+     "authors": "Junwu Tu",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 9,
+     "tags": [
+      "enumerative",
+      "moduli space",
+      "calabi-yau"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Let $\\widetilde{M}$ be a miniversal moduli space of pairs $(X,\\Omega)$ consisting of a simply connected smooth projective Calabi-Yau threefold and a nowhere-vanishing holomorphic volume form on it."
+    },
+    {
+     "id": "2612.34947",
+     "kind": "new",
+     "title": "Lorentzian polynomiality and a local limit theorem for super intersection numbers",
+     "authors": "Xuanyu Huang, Kefeng Liu, Hao Xu, Yanhui Zhi",
+     "categories": [
+      "math.AG",
+      "math-ph",
+      "math.DG",
+      "math.MP"
+     ],
+     "score": 7,
+     "tags": [
+      "moduli space of stable curves",
+      "stable curves",
+      "moduli space"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Hashemi~\\cite{H} proved that the exponential generating polynomials for mixed intersections of $\\psi$-, $\\kappa$- and $\\lambda$-classes on the moduli space of stable curves are Lorentzian, thereby settling the balancing conjecture of Liu and Xu. We generalize Hashemi's work to super intersection numbers and prove the corresponding balancing inequalities."
+    },
+    {
+     "id": "2612.33174",
+     "kind": "new",
+     "title": "Characteristic Numbers for Cubics, Quartics and Quintics via Weighted Blow-ups",
+     "authors": "Andreas Kretschmer",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 6,
+     "tags": [
+      "tangency condition",
+      "blow-ups"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We compute the characteristic numbers of smooth cubic and quartic hypersurfaces, in principle in any dimension, passing through $a$ general points and tangent to $b$ general lines. In addition, we take the opportunity to announce the characteristic numbers for smooth plane quintics, the proof of which shall follow."
+    },
+    {
+     "id": "2612.34489",
+     "kind": "new",
+     "title": "Affinizations of Cotangent Bundles of Reductive Group Compactifications",
+     "authors": "Nikolay Kononenko",
+     "categories": [
+      "math.AG",
+      "math.RT"
+     ],
+     "score": 6,
+     "tags": [
+      "logarithmic cotangent",
+      "fano"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Let $G$ be a connected complex reductive group and let $X$ be a smooth projective $G\\times G$-equivariant compactification of $G$. We prove that the algebra $\\mathbb{C}[T^\\ast X]$ of regular functions on the cotangent bundle of $X$ is finitely generated and that its spectrum $M$ has symplectic singularities in the sense of Beauville."
+    }
+   ]
+  },
+  {
    "date": "2026-12-21",
    "total": 202,
    "papers": [

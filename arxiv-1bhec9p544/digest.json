@@ -1,6 +1,157 @@
 {
  "days": [
   {
+   "date": "2026-12-23",
+   "total": 273,
+   "papers": [
+    {
+     "id": "2612.36845",
+     "kind": "new",
+     "title": "On positivity of $\\psi$-classes on spaces of stable maps",
+     "authors": "Alessio Cela, Yi Qun Liu",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 22,
+     "tags": [
+      "stable maps",
+      "psi-class",
+      "moduli space of stable pointed curves",
+      "moduli space",
+      "genus-zero"
+     ],
+     "people": [
+      "Alessio Cela"
+     ],
+     "notes": [
+      "Alessio Cela is a student of Pandharipande"
+     ],
+     "snippet": "Keel established the nefness of the psi-classes on the moduli space of stable pointed curves in his paper \"Basepoint freeness for nef and big line bundles in positive characteristic''. We show that nefness can fail on moduli spaces of genus-zero stable maps to a product of partial flag varieties."
+    },
+    {
+     "id": "2612.36009",
+     "kind": "new",
+     "title": "Gromov-Witten invariants with weighted twisted stable maps",
+     "authors": "Rachel Webb",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 26,
+     "tags": [
+      "gromov-witten",
+      "twisted stable maps",
+      "stable maps",
+      "wall-crossing",
+      "deligne-mumford"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "For a smooth proper tame Deligne-Mumford stack $X$ with projective coarse moduli space, we define twisted Gromov-Witten invariants of $X$ with respect to weight data $ (a_1, \\ldots, a_n) \\in (0, 1]^n$, using the theory of generalized log twisted curves and stable maps developed by Olsson and the author. Unlike the projective case, weighted twisted invariants depend on the value of $(a_1, \\ldots, a_n)$ in general."
+    },
+    {
+     "id": "2612.37202",
+     "kind": "new",
+     "title": "The double ramification hierarchy of the relative projective line and the 2D-Toda hierarchy",
+     "authors": "Paolo Rossi",
+     "categories": [
+      "math.AG",
+      "math-ph",
+      "math.MP"
+     ],
+     "score": 18,
+     "tags": [
+      "double ramification",
+      "gromov-witten",
+      "relative gromov",
+      "contact orders",
+      "genus zero"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We consider the infinite-rank partial cohomological field theory associated to the Gromov--Witten theory of the projective line relative to two points, with signed contact orders. We show that its double ramification hierarchy admits a reduction to the 2D-Toda hierarchy. The fields of the reduced hierarchy correspond to the ordinary point class and to insertions of negative contact order at the two relative points."
+    },
+    {
+     "id": "2612.36741",
+     "kind": "cross",
+     "title": "Quantum BCOV Theory on Calabi--Yau Manifolds I : The Local Model",
+     "authors": "Si Li, Minghao Wang",
+     "categories": [
+      "math-ph",
+      "hep-th",
+      "math.AG",
+      "math.DG",
+      "math.MP",
+      "math.QA"
+     ],
+     "score": 11,
+     "tags": [
+      "gromov-witten",
+      "mirror symmetry",
+      "calabi-yau",
+      "deligne-mumford",
+      "moduli space"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "This is the first in a series of papers in which we construct a canonical quantization of BCOV theory on Calabi--Yau manifolds and the corresponding higher-genus $B$-model in the framework developed by Costello and the first author \\cite{CL}. Mirror symmetry conjecturally identifies this $B$-model with the Gromov--Witten theory of the mirror Calabi--Yau manifold."
+    },
+    {
+     "id": "2612.35693",
+     "kind": "new",
+     "title": "Homological mirror symmetry via tensor-triangular geometry",
+     "authors": "Kyungmin Rho",
+     "categories": [
+      "math.SG",
+      "math.AG",
+      "math.CT",
+      "math.RT"
+     ],
+     "score": 7,
+     "tags": [
+      "mirror symmetry"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We discuss a tensor-triangular geometric approach to the homological mirror symmetry program. In particular, we present a necessary and sufficient condition (the mirror condition) for a Fukaya category to be equivalent to the perfect derived category of a separated Noetherian scheme."
+    },
+    {
+     "id": "2612.37456",
+     "kind": "new",
+     "title": "Caporaso-Harris Algorithm for Quadratically Enriched Plane Curve Counts",
+     "authors": "Andr\\'es Jaramillo Puentes, Hannah Markwig, Sabrina Pauli, Felix R\\\"ohrle",
+     "categories": [
+      "math.AG",
+      "math.CO"
+     ],
+     "score": 5,
+     "tags": [
+      "tropical curve",
+      "tropical"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We describe a Caporaso-Harris style recursive algorithm for computing quadratically enriched counts of plane tropical curves with multiquadratic point condition. By the correspondence theorem from our previous work, this gives an effective algorithm for computing quadratically enriched counts of algebraic curves. The algorithm is purely combinatorial and we provide an implementation."
+    },
+    {
+     "id": "2612.37453",
+     "kind": "new",
+     "title": "Positivity of the CM Line Bundle on Weighted K-Moduli Spaces",
+     "authors": "Daniel Apsley",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 4,
+     "tags": [
+      "moduli space",
+      "fano"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Weighted K-stability is an algebraic condition introduced to detect the existence of weighted soliton metrics, which generalize K\\\"ahler-Einstein metrics and K\\\"ahler-Ricci solitons. This notion can also be used to construct compact moduli spaces of Fano varieties."
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "total": 417,
    "papers": [

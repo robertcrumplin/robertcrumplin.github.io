@@ -1,6 +1,92 @@
 {
  "days": [
   {
+   "date": "2026-12-24",
+   "total": 246,
+   "papers": [
+    {
+     "id": "2612.38690",
+     "kind": "new",
+     "title": "All Genus Landau-Ginzburg/Calabi-Yau Correspondence for Quintic 3-Folds",
+     "authors": "Shuai Guo, Felix Janda, Yongbin Ruan",
+     "categories": [
+      "math.AG",
+      "math-ph",
+      "math.MP"
+     ],
+     "score": 18,
+     "tags": [
+      "gromov-witten",
+      "landau-ginzburg",
+      "calabi-yau",
+      "genus-zero"
+     ],
+     "people": [
+      "Felix Janda",
+      "Yongbin Ruan"
+     ],
+     "notes": [
+      "Felix Janda is a student of Pandharipande"
+     ],
+     "snippet": "We prove the polynomial form of the Landau-Ginzburg/Calabi-Yau correspondence for quintic threefolds. For every $g\\geq 2$, the normalized Gromov-Witten and Fan-Jarvis-Ruan-Witten potentials are evaluations of the same polynomial $P_g$ in five generators determined by genus-zero B-model data."
+    },
+    {
+     "id": "2612.38119",
+     "kind": "new",
+     "title": "Graded Quantum Cohomology and Lagrangian Branes",
+     "authors": "Andrea Piccirilli",
+     "categories": [
+      "math.SG",
+      "math.AG"
+     ],
+     "score": 10,
+     "tags": [
+      "quantum cohomology",
+      "mirror symmetry"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We show how the graded Frobenius algebra structure of quantum cohomology can be used to determine the topology of monotone Lagrangians, constrain their superpotentials and describe their contribution to the Fukaya category."
+    },
+    {
+     "id": "2612.38950",
+     "kind": "new",
+     "title": "A proof of Nekrasov's magnificent four conjecture via the degeneration formula",
+     "authors": "Xiaolong Liu",
+     "categories": [
+      "math.AG",
+      "hep-th",
+      "math-ph",
+      "math.MP"
+     ],
+     "score": 10,
+     "tags": [
+      "degeneration formula",
+      "donaldson-thomas"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We give a new proof of Nekrasov's magnificent four conjecture via a degeneration formula and a quantum difference equation. We also compute the zero-dimensional $K$-theoretic Donaldson-Thomas invariants for local curves and surfaces."
+    },
+    {
+     "id": "2612.39657",
+     "kind": "new",
+     "title": "Gauss-Manin connection and higher local fields",
+     "authors": "Sergey Gorchinskiy, Victor Przyjalkowski",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 4,
+     "tags": [
+      "mirror symmetry"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We show how Parshin residues of differential forms along branches of complete flags on varieties lead to horizontal maps on Gauss-Manin differential modules associated with top relative de Rham cohomology of function fields. In particular, higher residues provide solutions of the Picard-Fuchs differential equations in the case when the base is one-dimensional."
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "total": 273,
    "papers": [

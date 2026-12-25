@@ -1,6 +1,82 @@
 {
  "days": [
   {
+   "date": "2026-12-25",
+   "total": 224,
+   "papers": [
+    {
+     "id": "2612.40500",
+     "kind": "new",
+     "title": "Categorical enumerative invariants and semisimple cohomological field theories",
+     "authors": "Yunfan He, Zhuoke Yang",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 9,
+     "tags": [
+      "enumerative",
+      "givental"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We realize the descendant integrals of every semisimple cohomological field theory over $\\mathbb{C}$ with a flat unit as categorical enumerative invariants for all stable $(g,n)$ with $n\\geq 1$. Our construction starts from a product of Clifford algebras. A change of splitting of the noncommutative Hodge filtration implements the $R$-matrix action in Givental-Teleman reconstruction."
+    },
+    {
+     "id": "2612.40539",
+     "kind": "new",
+     "title": "Complete prepotential via tropical curve",
+     "authors": "Jiarun Li, Futoshi Yagi",
+     "categories": [
+      "hep-th"
+     ],
+     "score": 8,
+     "tags": [
+      "tropical curve",
+      "tropical"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We provide a systematic method to obtain complete prepotentials from the 5d decompactification limit of Seiberg--Witten curves, which is identified as the tropical limit of the defining polynomial. We also discuss how to obtain physical Coulomb moduli, on which the complete prepotential is defined."
+    },
+    {
+     "id": "2612.40795",
+     "kind": "new",
+     "title": "Orbifold degenerations of del Pezzo surfaces",
+     "authors": "Joaqu\\'in Moraga, Juan Pablo Z\\'u\\~niga",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 8,
+     "tags": [
+      "toric degeneration",
+      "del pezzo",
+      "toric",
+      "fano"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "In this paper, we study orbifold degenerations of smooth del Pezzo surfaces. We study them from the perspective of cluster type surfaces. Cluster type surfaces are special compactifications of $\\mathbb{G}_m^2$ on which the volume form has no zeros. We prove that Fano orbifold degenerations of smooth del Pezzo surfaces are of cluster type except for an explicit bounded family."
+    },
+    {
+     "id": "2612.40929",
+     "kind": "new",
+     "title": "Classification of Fano Manifolds with Nef Tangent Bundle",
+     "authors": "Tianshu Jiang, Jiayu Li",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 6,
+     "tags": [
+      "quantum cohomology",
+      "fano"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We propose a proof of the Campana-Peternell conjecture that every complex Fano manifold with nef tangent bundle is rational homogeneous. Our approach rests on two results concerning the rational cohomology rings of these manifolds. In Part I, we show that the graded rational cohomology ring of every such manifold $X$ is isomorphic to that of a rational homogeneous space $G/P$."
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "total": 246,
    "papers": [

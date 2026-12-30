@@ -1,6 +1,107 @@
 {
  "days": [
   {
+   "date": "2026-12-30",
+   "total": 234,
+   "papers": [
+    {
+     "id": "2612.46324",
+     "kind": "new",
+     "title": "BV-algebras on stable graphs and the gluing identities of cohomological field theories",
+     "authors": "Wu-yen Chuang, Yi-Jing Tseng",
+     "categories": [
+      "math.AG",
+      "hep-th"
+     ],
+     "score": 13,
+     "tags": [
+      "gromov-witten",
+      "moduli spaces of stable curves",
+      "stable curves",
+      "tropical",
+      "moduli space"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Differential forms representing the cycle classes of a Chow-valued cohomological field theory need not satisfy the gluing identities exactly. For an ungraded state space over $\\mathbb C$, we construct a differential graded Batalin--Vilkovisky algebra on stable graphs and correct these discrepancies on products of moduli spaces of stable curves."
+    },
+    {
+     "id": "2612.45979",
+     "kind": "new",
+     "title": "Topological Recursion, Crepant Transformation Conjecture, and Holomorphic Anomaly Equations",
+     "authors": "Bohan Fang, Chiu-Chu Melissa Liu, Song Yu, Zhengyu Zong",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 10,
+     "tags": [
+      "gromov-witten",
+      "mirror symmetry",
+      "calabi-yau",
+      "toric"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We prove two structural results on the higher-genus Gromov-Witten theory of toric Calabi-Yau 3-orbifolds: the all-genus Crepant Transformation Conjecture and the Bershadsky-Cecotti-Ooguri-Vafa holomorphic anomaly equations. We establish both results for the closed theory, the primary theory, the equivariant descendant theory with integral structures, and the open theory relative to Aganagic-Vafa branes."
+    },
+    {
+     "id": "2612.46245",
+     "kind": "new",
+     "title": "Stable perverse coherent sheaves on the blow-up, quantum toroidal gl_{1|1} algebra and O(-mC)-twist",
+     "authors": "Hiroaki Kanno (Graduate School of Mathematics, Nagoya University, Nagoya, Japan), Ryo Ohkawa (Center for Mathematical,Data Sciences, Kobe University, Kobe, Japan), Jun'ichi Shiraishi (Graduate School of Mathematical Sciences, University of Tokyo, Komaba, Tokyo, Japan)",
+     "categories": [
+      "math.AG",
+      "hep-th",
+      "math-ph",
+      "math.MP",
+      "math.QA"
+     ],
+     "score": 4,
+     "tags": [
+      "blow-up",
+      "moduli space"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We employ the quiver description of the moduli space of the perverse coherent sheaves E on the blow-up \\widehat{P}^2 to construct a representation of the shifted quantum toroidal algebra U_{q,t}(\\widehat{\\widehat{gl}}_{1|1}) by the correspondence. In the quiver description the space of stability parameters is decomposed into the chambers C_m."
+    },
+    {
+     "id": "2612.46717",
+     "kind": "new",
+     "title": "The G\\\"ottsche-Mellit Conjecture via Wall-Crossing",
+     "authors": "Wei-Ping Li, Wanmin Liu, Zhongyi Shi",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 4,
+     "tags": [
+      "wall-crossing",
+      "blowup"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We prove G\\\"ottsche and Mellit's conjectural product formula for the universal series associated with $K_S^2$ in the refined Verlinde and Segre formulas for Hilbert schemes of points on a surface $S$. We use wall-crossing for perverse coherent sheaves to compute the blowup factor for the generating series of tautological Chern integrals."
+    },
+    {
+     "id": "2612.46892",
+     "kind": "new",
+     "title": "Linear bounds for generalized theta functions",
+     "authors": "Xucheng Zhang",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 4,
+     "tags": [
+      "theta functions",
+      "moduli space"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We prove linear bounds for global generation of generalized theta line bundles on moduli spaces of semistable bundles of rank $r$ on a smooth projective curve. For every integer $m \\geq 2$, the $m$-th tensor power is globally generated when $r \\leq 2m+1$ on fixed-determinant moduli and when $r<2m$ on the full moduli space, in every degree. This proves the base point freeness assertions in two conjectures of Popa."
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "total": 468,
    "papers": [

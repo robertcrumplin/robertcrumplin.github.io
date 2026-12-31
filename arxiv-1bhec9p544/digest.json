@@ -1,6 +1,50 @@
 {
  "days": [
   {
+   "date": "2026-12-31",
+   "total": 247,
+   "papers": [
+    {
+     "id": "2612.48179",
+     "kind": "new",
+     "title": "Mixed differential calculus and Monge-Ampere equations on tropical varieties",
+     "authors": "Omid Amini, Matthieu Piquerez, Lyuhui Wu",
+     "categories": [
+      "math.AG",
+      "math.CO",
+      "math.DG"
+     ],
+     "score": 10,
+     "tags": [
+      "tropical variet",
+      "tropical",
+      "calabi-yau"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Given a polyhedral complex composed of finitely many faces, a cohomology coefficient is a map that associates a finite dimensional graded algebra to each face, and satisfies a set of basic properties with respect to inclusion of faces. In this paper, we introduce a differential calculus on polyhedral complexes enriched with a cohomology coefficient."
+    },
+    {
+     "id": "2612.48094",
+     "kind": "new",
+     "title": "Frobenius-trivial bundles and variation of the local fundamental group schemes of curves in characteristic two",
+     "authors": "Lingguang Li, Shusuke Otabe, Lei Zhang",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 6,
+     "tags": [
+      "moduli space of curves",
+      "moduli stack",
+      "genus-two"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We construct parameter stacks of stable bundles with trivial determinant whose pullbacks under an iterate of Frobenius are trivial in every characteristic $p>0$ and for every rank $r\\ge 2$. These stacks are of finite type, and their images in the moduli stack $\\mathcal M_g$ of curves of genus $g\\ge 2$ form an increasing sequence of constructible loci."
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "total": 234,
    "papers": [

@@ -1,6 +1,185 @@
 {
  "days": [
   {
+   "date": "2027-01-01",
+   "total": 314,
+   "papers": [
+    {
+     "id": "2612.50883",
+     "kind": "new",
+     "title": "Relative mirror symmetry for varieties with nef anticanonical class and instanton corrections",
+     "authors": "Fenglong You",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 28,
+     "tags": [
+      "mirror symmetry",
+      "log calabi-yau",
+      "enumerative",
+      "relative invariants",
+      "i-function"
+     ],
+     "people": [
+      "Fenglong You"
+     ],
+     "notes": [],
+     "snippet": "We consider a log Calabi--Yau pair $(X,D)$, where $-K_X$ is nef and $D=\\sum_{i=1}^m D_i$ is snc. We study the $I$-function of the pair $(X,D)$. When $D_i$ is not nef, it comes with an additional mirror map associated with $D_i$."
+    },
+    {
+     "id": "2612.50762",
+     "kind": "new",
+     "title": "The moving point and the Virasoro equations for the Kiem--Li theory",
+     "authors": "Hsian-Hua Tseng",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 8,
+     "tags": [
+      "genus-one"
+     ],
+     "people": [
+      "Hsian-Hua Tseng"
+     ],
+     "notes": [],
+     "snippet": "We give an all-genus proof of the Virasoro equations for the Kiem--Li cosection operation with stabilization factor $|G|^g/\\deg(\\mathrm{st})$, the spin sign and the metric determined by the unit triple. The argument includes invariant broad states. We compare two specializations of a Koszul class over the third infinitesimal neighborhood of a moving point."
+    },
+    {
+     "id": "2612.51089",
+     "kind": "new",
+     "title": "Closed-string reconstruction of SYZ mirrors",
+     "authors": "Yoel Groman",
+     "categories": [
+      "math.SG",
+      "math.AG"
+     ],
+     "score": 18,
+     "tags": [
+      "syz",
+      "gross-siebert",
+      "enumerative",
+      "mirror symmetry",
+      "calabi-yau"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Given a proper singular Maslov-zero Lagrangian torus fibration on an open subset of a symplectic Calabi-Yau manifold, we construct a non-Archimedean analytic mirror with an SYZ fibration over the same base. Relative symplectic cohomology and its restriction maps determine both the mirror and its projection."
+    },
+    {
+     "id": "2612.49694",
+     "kind": "new",
+     "title": "orbifold Landau-Ginzburg mirror symmetry for $x^p+y^q$",
+     "authors": "Weiqiang He, Si Li",
+     "categories": [
+      "math.AG",
+      "math-ph",
+      "math.MP"
+     ],
+     "score": 14,
+     "tags": [
+      "mirror symmetry",
+      "landau-ginzburg",
+      "givental",
+      "genus-zero"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "The Landau--Ginzburg/Landau--Ginzburg closed string mirror symmetry predicts the equivalence of FJRW theory for invertible singularities $W$ with the maximal diagonal symmetry $G_W$ and the Saito-Givenral theory of $W^T$."
+    },
+    {
+     "id": "2612.50421",
+     "kind": "new",
+     "title": "Bounds on the index of log Calabi--Yau surfaces",
+     "authors": "Fabio Bernasconi, Jakub Witaszek, Zheng Xu",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 11,
+     "tags": [
+      "log calabi-yau",
+      "calabi-yau"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Let $(X,\\Delta)$ be a semi-log canonical Calabi--Yau surface pair with standard coefficients over a perfect field $k$ of characteristic $p>42$. We prove that $p$ does not divide the global index of $K_X+\\Delta$. In the klt case, we further show that the global index is at most 66."
+    },
+    {
+     "id": "2612.50491",
+     "kind": "new",
+     "title": "Nonperturbative topological recursion, all flux topological vertex, and ADKMV conjecture for toric Calabi-Yau 3-orbifolds",
+     "authors": "Jinghao Yu, Zhengyu Zong",
+     "categories": [
+      "math.AG",
+      "math-ph",
+      "math.MP"
+     ],
+     "score": 9,
+     "tags": [
+      "gromov-witten",
+      "calabi-yau",
+      "toric"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We identify the all-flux total partition function with nonperturbative topological recursion for a smooth semi-projective toric Calabi-Yau threefold with multiple outer Aganagic-Vafa branes."
+    },
+    {
+     "id": "2612.50676",
+     "kind": "new",
+     "title": "Rationality of Quiver Moduli spaces, their Galois descents and Hurwitz spaces",
+     "authors": "Jaya NN Iyer",
+     "categories": [
+      "math.AG"
+     ],
+     "score": 7,
+     "tags": [
+      "hurwitz space",
+      "moduli space"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Let $k$ be an arbitrary field with separable closure $\\ks$ and $\\Gal=\\Gal(\\ks/k)$. For a finite quiver $Q$, a dimension vector $d$ and a stability parameter $\\theta$, King's moduli space $\\cM^{\\theta\\text{-}ss}_{Q,d}$ of semistable representations acquires $k$-forms from two independent sources: a Galois action permuting the vertices and arrows of $Q$, and a Galois twist of the coefficients by a Brauer class, as …"
+    },
+    {
+     "id": "2612.50660",
+     "kind": "new",
+     "title": "Boundary stratifications of Hurwitz spaces with arbitrary target genus",
+     "authors": "Darragh Glynn",
+     "categories": [
+      "math.AG",
+      "math.CO",
+      "math.GT"
+     ],
+     "score": 6,
+     "tags": [
+      "hurwitz space",
+      "tropical"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "Let $\\mathcal{H}$ be a Hurwitz space. Abramovich, Corti and Vistoli, building on work of Harris and Mumford, describe a smooth compactification $\\overline{\\mathcal{H}}$ whose boundary decomposes into locally closed, connected strata."
+    },
+    {
+     "id": "2612.50352",
+     "kind": "new",
+     "title": "K-stability of crepant resolutions of Fano varieties",
+     "authors": "Elena Denisova, Ruadha\\'i Dervan",
+     "categories": [
+      "math.AG",
+      "math.DG"
+     ],
+     "score": 4,
+     "tags": [
+      "fano",
+      "calabi-yau"
+     ],
+     "people": [],
+     "notes": [],
+     "snippet": "We prove uniform K-stability of crepant resolutions of uniformly K-stable Fano varieties, with respect to polarisations which give the exceptional divisor small volume. Our result provides explicit uniformly K-stable polarisations, in contrast with corresponding analytic results."
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "total": 247,
    "papers": [
